@@ -1,0 +1,2547 @@
+{
+ "title": "The Longing and the Ancient Ones",
+ "audio": "02 The Longing and the Ancient Ones.flac",
+ "source_lrc": "02 The Longing and the Ancient Ones.lrc",
+ "method": "htdemucs vocal stem -> torchaudio MMS_FA forced alignment, each line inside its hand-stamped window, checked by a pass with each line's neighbours in a wider window",
+ "generated": "2026-11-20",
+ "units": "seconds",
+ "notes": "start/end: aligned onset/offset (line start falls back to hand_start when its words do not agree between the two passes). hand_start: the hand-stamped LRC time. dev = start - hand_start. score/confidence: mean CTC posterior (0..1); sung vowels score low even when placed right. agree: the anchored and the context pass put the word start within 0.35 s; rating comes from the share of agreeing words.",
+ "confidence": 0.379,
+ "rating": "high",
+ "summary": {
+  "lines": 30,
+  "words": 201,
+  "mean_word_score": 0.355,
+  "word_agreement": 0.92,
+  "line_agreement": 0.833,
+  "line_median_offset": 0.13,
+  "check_lines": [
+   1,
+   22
+  ],
+  "ok_words": 0.93,
+  "confidence": "high"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "tag": "",
+   "text": "Stand I towards the pantheon of our deities",
+   "start": 46.58,
+   "end": 54.43,
+   "hand_start": 46.58,
+   "dev": 0.0,
+   "confidence": 0.175,
+   "source": "hand",
+   "agree": 0.75,
+   "check": true,
+   "max_gap": 4.64,
+   "global_start": 47.36,
+   "words": [
+    {
+     "w": "Stand",
+     "start": 47.36,
+     "end": 47.76,
+     "score": 0.377,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 47.36,
+     "global_start": 47.36
+    },
+    {
+     "w": "I",
+     "start": 47.92,
+     "end": 47.96,
+     "score": 0.313,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 47.92,
+     "global_start": 47.92
+    },
+    {
+     "w": "towards",
+     "start": 48.34,
+     "end": 48.68,
+     "score": 0.118,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 48.34,
+     "global_start": 48.34
+    },
+    {
+     "w": "the",
+     "start": 48.7,
+     "end": 48.8,
+     "score": 0.102,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 48.7,
+     "global_start": 48.7
+    },
+    {
+     "w": "pantheon",
+     "start": 48.86,
+     "end": 49.4,
+     "score": 0.081,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 48.86,
+     "global_start": 48.86
+    },
+    {
+     "w": "of",
+     "start": 49.74,
+     "end": 49.84,
+     "score": 0.043,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 49.42,
+     "global_start": 49.42
+    },
+    {
+     "w": "our",
+     "start": 54.48,
+     "end": 54.6,
+     "score": 0.319,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 49.74,
+     "global_start": 49.74
+    },
+    {
+     "w": "deities",
+     "start": 54.62,
+     "end": 54.43,
+     "score": 0.047,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 49.86,
+     "global_start": 49.86
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "tag": "",
+   "text": "Conjuration...",
+   "start": 54.4,
+   "end": 55.2,
+   "hand_start": 54.43,
+   "dev": -0.03,
+   "confidence": 0.856,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.0,
+   "global_start": 54.4,
+   "words": [
+    {
+     "w": "Conjuration...",
+     "start": 54.4,
+     "end": 55.2,
+     "score": 0.856,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 54.4,
+     "global_start": 54.4
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "tag": "",
+   "text": "Let the Mighty Ones, the rulers of the night and day,",
+   "start": 56.58,
+   "end": 60.32,
+   "hand_start": 56.55,
+   "dev": 0.03,
+   "confidence": 0.579,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 1.22,
+   "global_start": 56.58,
+   "words": [
+    {
+     "w": "Let",
+     "start": 56.58,
+     "end": 56.76,
+     "score": 0.435,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 56.58,
+     "global_start": 56.58
+    },
+    {
+     "w": "the",
+     "start": 56.78,
+     "end": 56.88,
+     "score": 0.453,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 56.78,
+     "global_start": 56.78
+    },
+    {
+     "w": "Mighty",
+     "start": 56.9,
+     "end": 57.24,
+     "score": 0.313,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 56.9,
+     "global_start": 56.9
+    },
+    {
+     "w": "Ones,",
+     "start": 57.34,
+     "end": 57.56,
+     "score": 0.588,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 57.34,
+     "global_start": 57.34
+    },
+    {
+     "w": "the",
+     "start": 58.78,
+     "end": 58.9,
+     "score": 0.839,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 58.78,
+     "global_start": 58.78
+    },
+    {
+     "w": "rulers",
+     "start": 58.94,
+     "end": 59.34,
+     "score": 0.816,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 58.94,
+     "global_start": 58.94
+    },
+    {
+     "w": "of",
+     "start": 59.38,
+     "end": 59.5,
+     "score": 0.849,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 59.38,
+     "global_start": 59.38
+    },
+    {
+     "w": "the",
+     "start": 59.52,
+     "end": 59.62,
+     "score": 0.481,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 59.52,
+     "global_start": 59.52
+    },
+    {
+     "w": "night",
+     "start": 59.64,
+     "end": 59.88,
+     "score": 0.196,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 59.64,
+     "global_start": 59.64
+    },
+    {
+     "w": "and",
+     "start": 59.92,
+     "end": 60.08,
+     "score": 0.422,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 59.92,
+     "global_start": 59.92
+    },
+    {
+     "w": "day,",
+     "start": 60.1,
+     "end": 60.32,
+     "score": 0.978,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 60.1,
+     "global_start": 60.1
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "tag": "",
+   "text": "Hear my words",
+   "start": 62.82,
+   "end": 66.28,
+   "hand_start": 62.57,
+   "dev": 0.25,
+   "confidence": 0.811,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.06,
+   "global_start": 62.82,
+   "words": [
+    {
+     "w": "Hear",
+     "start": 62.82,
+     "end": 63.02,
+     "score": 0.704,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 62.82,
+     "global_start": 62.82
+    },
+    {
+     "w": "my",
+     "start": 63.06,
+     "end": 63.22,
+     "score": 0.99,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 63.06,
+     "global_start": 63.06
+    },
+    {
+     "w": "words",
+     "start": 63.28,
+     "end": 66.28,
+     "score": 0.739,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 63.28,
+     "global_start": 63.28
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "tag": "",
+   "text": "Let my chanting light the candles of us",
+   "start": 70.6,
+   "end": 73.54,
+   "hand_start": 70.68,
+   "dev": -0.08,
+   "confidence": 0.73,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.78,
+   "global_start": 70.6,
+   "words": [
+    {
+     "w": "Let",
+     "start": 70.6,
+     "end": 70.8,
+     "score": 0.989,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 70.6,
+     "global_start": 70.6
+    },
+    {
+     "w": "my",
+     "start": 70.84,
+     "end": 71.0,
+     "score": 0.986,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 70.84,
+     "global_start": 70.84
+    },
+    {
+     "w": "chanting",
+     "start": 71.06,
+     "end": 71.58,
+     "score": 0.9,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 71.06,
+     "global_start": 71.06
+    },
+    {
+     "w": "light",
+     "start": 72.36,
+     "end": 72.58,
+     "score": 0.681,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 72.36,
+     "global_start": 72.36
+    },
+    {
+     "w": "the",
+     "start": 72.62,
+     "end": 72.7,
+     "score": 0.69,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 72.62,
+     "global_start": 72.62
+    },
+    {
+     "w": "candles",
+     "start": 72.74,
+     "end": 73.14,
+     "score": 0.596,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 72.74,
+     "global_start": 72.74
+    },
+    {
+     "w": "of",
+     "start": 73.18,
+     "end": 73.32,
+     "score": 0.494,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 73.18,
+     "global_start": 73.18
+    },
+    {
+     "w": "us",
+     "start": 73.36,
+     "end": 73.54,
+     "score": 0.501,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 73.36,
+     "global_start": 73.36
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "tag": "",
+   "text": "That will forever burn",
+   "start": 74.64,
+   "end": 76.14,
+   "hand_start": 74.68,
+   "dev": -0.04,
+   "confidence": 0.61,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.32,
+   "global_start": 74.64,
+   "words": [
+    {
+     "w": "That",
+     "start": 74.64,
+     "end": 74.86,
+     "score": 0.522,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 74.64,
+     "global_start": 74.64
+    },
+    {
+     "w": "will",
+     "start": 74.9,
+     "end": 75.08,
+     "score": 0.327,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 74.9,
+     "global_start": 74.9
+    },
+    {
+     "w": "forever",
+     "start": 75.4,
+     "end": 75.8,
+     "score": 0.916,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 75.4,
+     "global_start": 75.4
+    },
+    {
+     "w": "burn",
+     "start": 75.86,
+     "end": 76.14,
+     "score": 0.673,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 75.86,
+     "global_start": 75.86
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "tag": "",
+   "text": "Enlightened by the Moon, by her enchanting light",
+   "start": 90.72,
+   "end": 97.27,
+   "hand_start": 90.83,
+   "dev": -0.11,
+   "confidence": 0.127,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.6,
+   "global_start": 90.72,
+   "words": [
+    {
+     "w": "Enlightened",
+     "start": 90.72,
+     "end": 91.48,
+     "score": 0.168,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.72,
+     "global_start": 90.72
+    },
+    {
+     "w": "by",
+     "start": 91.76,
+     "end": 92.06,
+     "score": 0.119,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 91.76,
+     "global_start": 91.76
+    },
+    {
+     "w": "the",
+     "start": 92.14,
+     "end": 92.28,
+     "score": 0.1,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 92.14,
+     "global_start": 92.14
+    },
+    {
+     "w": "Moon,",
+     "start": 92.36,
+     "end": 92.64,
+     "score": 0.039,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 92.36,
+     "global_start": 92.36
+    },
+    {
+     "w": "by",
+     "start": 92.9,
+     "end": 93.18,
+     "score": 0.129,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 92.9,
+     "global_start": 92.9
+    },
+    {
+     "w": "her",
+     "start": 93.18,
+     "end": 93.38,
+     "score": 0.186,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 93.18,
+     "global_start": 93.18
+    },
+    {
+     "w": "enchanting",
+     "start": 93.42,
+     "end": 94.34,
+     "score": 0.126,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 93.42,
+     "global_start": 93.42
+    },
+    {
+     "w": "light",
+     "start": 94.94,
+     "end": 97.27,
+     "score": 0.146,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 94.94,
+     "global_start": 94.94
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "tag": "",
+   "text": "The dark path of witchcraft that tread I",
+   "start": 97.06,
+   "end": 101.58,
+   "hand_start": 97.27,
+   "dev": -0.21,
+   "confidence": 0.168,
+   "source": "aligned",
+   "agree": 0.75,
+   "check": false,
+   "max_gap": 0.68,
+   "global_start": 97.06,
+   "words": [
+    {
+     "w": "The",
+     "start": 97.06,
+     "end": 97.16,
+     "score": 0.106,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 97.06,
+     "global_start": 97.06
+    },
+    {
+     "w": "dark",
+     "start": 97.28,
+     "end": 98.0,
+     "score": 0.166,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 97.28,
+     "global_start": 97.28
+    },
+    {
+     "w": "path",
+     "start": 98.16,
+     "end": 98.48,
+     "score": 0.17,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 98.16,
+     "global_start": 98.16
+    },
+    {
+     "w": "of",
+     "start": 98.54,
+     "end": 98.88,
+     "score": 0.313,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 98.54,
+     "global_start": 98.54
+    },
+    {
+     "w": "witchcraft",
+     "start": 98.98,
+     "end": 99.86,
+     "score": 0.202,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 98.98,
+     "global_start": 98.98
+    },
+    {
+     "w": "that",
+     "start": 100.18,
+     "end": 100.58,
+     "score": 0.082,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 100.18,
+     "global_start": 100.18
+    },
+    {
+     "w": "tread",
+     "start": 100.58,
+     "end": 100.86,
+     "score": 0.308,
+     "agree": false,
+     "from": "context",
+     "context_start": 100.58,
+     "global_start": 100.58
+    },
+    {
+     "w": "I",
+     "start": 101.54,
+     "end": 101.58,
+     "score": 0.001,
+     "agree": false,
+     "from": "context",
+     "context_start": 101.54,
+     "global_start": 101.54
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "tag": "",
+   "text": "Forever burning flames of your wisdom in my heart",
+   "start": 103.5,
+   "end": 109.68,
+   "hand_start": 103.55,
+   "dev": -0.05,
+   "confidence": 0.318,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 103.5,
+   "words": [
+    {
+     "w": "Forever",
+     "start": 103.5,
+     "end": 104.08,
+     "score": 0.518,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 103.5,
+     "global_start": 103.5
+    },
+    {
+     "w": "burning",
+     "start": 104.1,
+     "end": 104.48,
+     "score": 0.22,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 104.1,
+     "global_start": 104.1
+    },
+    {
+     "w": "flames",
+     "start": 104.48,
+     "end": 104.9,
+     "score": 0.398,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 104.48,
+     "global_start": 104.48
+    },
+    {
+     "w": "of",
+     "start": 104.96,
+     "end": 105.1,
+     "score": 0.55,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 104.96,
+     "global_start": 104.96
+    },
+    {
+     "w": "your",
+     "start": 105.12,
+     "end": 105.28,
+     "score": 0.268,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 105.12,
+     "global_start": 105.12
+    },
+    {
+     "w": "wisdom",
+     "start": 105.32,
+     "end": 106.14,
+     "score": 0.467,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 105.32,
+     "global_start": 105.32
+    },
+    {
+     "w": "in",
+     "start": 106.2,
+     "end": 106.42,
+     "score": 0.006,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 106.2,
+     "global_start": 106.2
+    },
+    {
+     "w": "my",
+     "start": 106.52,
+     "end": 106.82,
+     "score": 0.129,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 106.52,
+     "global_start": 106.52
+    },
+    {
+     "w": "heart",
+     "start": 106.92,
+     "end": 109.68,
+     "score": 0.308,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 106.92,
+     "global_start": 106.92
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "tag": "",
+   "text": "In the rotten kingdoms as I agonize",
+   "start": 109.76,
+   "end": 113.32,
+   "hand_start": 109.68,
+   "dev": 0.08,
+   "confidence": 0.356,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.5,
+   "global_start": 109.76,
+   "words": [
+    {
+     "w": "In",
+     "start": 109.76,
+     "end": 109.88,
+     "score": 0.188,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 109.76,
+     "global_start": 109.76
+    },
+    {
+     "w": "the",
+     "start": 109.9,
+     "end": 110.0,
+     "score": 0.186,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 109.9,
+     "global_start": 109.9
+    },
+    {
+     "w": "rotten",
+     "start": 110.1,
+     "end": 110.52,
+     "score": 0.376,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 110.1,
+     "global_start": 110.1
+    },
+    {
+     "w": "kingdoms",
+     "start": 110.7,
+     "end": 111.36,
+     "score": 0.424,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 110.7,
+     "global_start": 110.7
+    },
+    {
+     "w": "as",
+     "start": 111.4,
+     "end": 111.7,
+     "score": 0.503,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 111.4,
+     "global_start": 111.4
+    },
+    {
+     "w": "I",
+     "start": 112.06,
+     "end": 112.1,
+     "score": 0.639,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 112.06,
+     "global_start": 112.06
+    },
+    {
+     "w": "agonize",
+     "start": 112.6,
+     "end": 113.32,
+     "score": 0.174,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 112.6,
+     "global_start": 112.6
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "tag": "",
+   "text": "We are scattered but bright stars in the sky",
+   "start": 113.14,
+   "end": 117.4,
+   "hand_start": 113.32,
+   "dev": -0.18,
+   "confidence": 0.177,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.16,
+   "global_start": 113.38,
+   "words": [
+    {
+     "w": "We",
+     "start": 113.14,
+     "end": 113.28,
+     "score": 0.05,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 113.38,
+     "global_start": 113.38
+    },
+    {
+     "w": "are",
+     "start": 113.44,
+     "end": 113.94,
+     "score": 0.261,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 113.44,
+     "global_start": 113.44
+    },
+    {
+     "w": "scattered",
+     "start": 114.02,
+     "end": 114.7,
+     "score": 0.065,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 114.02,
+     "global_start": 114.02
+    },
+    {
+     "w": "but",
+     "start": 114.76,
+     "end": 115.0,
+     "score": 0.021,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 114.76,
+     "global_start": 114.76
+    },
+    {
+     "w": "bright",
+     "start": 115.02,
+     "end": 115.44,
+     "score": 0.26,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 115.02,
+     "global_start": 115.02
+    },
+    {
+     "w": "stars",
+     "start": 115.5,
+     "end": 116.18,
+     "score": 0.262,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 115.5,
+     "global_start": 115.5
+    },
+    {
+     "w": "in",
+     "start": 116.24,
+     "end": 116.34,
+     "score": 0.347,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 116.24,
+     "global_start": 116.24
+    },
+    {
+     "w": "the",
+     "start": 116.36,
+     "end": 116.46,
+     "score": 0.115,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 116.36,
+     "global_start": 116.36
+    },
+    {
+     "w": "sky",
+     "start": 116.54,
+     "end": 117.4,
+     "score": 0.212,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 116.54,
+     "global_start": 116.54
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "tag": "",
+   "text": "Us the arising wisdom of darkness typify",
+   "start": 119.62,
+   "end": 125.95,
+   "hand_start": 119.66,
+   "dev": -0.04,
+   "confidence": 0.285,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.42,
+   "global_start": 119.62,
+   "words": [
+    {
+     "w": "Us",
+     "start": 119.62,
+     "end": 120.08,
+     "score": 0.382,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 119.62,
+     "global_start": 119.62
+    },
+    {
+     "w": "the",
+     "start": 120.2,
+     "end": 120.32,
+     "score": 0.099,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 120.2,
+     "global_start": 120.2
+    },
+    {
+     "w": "arising",
+     "start": 120.36,
+     "end": 121.08,
+     "score": 0.44,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 120.36,
+     "global_start": 120.36
+    },
+    {
+     "w": "wisdom",
+     "start": 121.24,
+     "end": 121.7,
+     "score": 0.247,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 121.24,
+     "global_start": 121.24
+    },
+    {
+     "w": "of",
+     "start": 121.76,
+     "end": 121.94,
+     "score": 0.341,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 121.76,
+     "global_start": 121.76
+    },
+    {
+     "w": "darkness",
+     "start": 122.04,
+     "end": 122.84,
+     "score": 0.351,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 122.04,
+     "global_start": 122.04
+    },
+    {
+     "w": "typify",
+     "start": 123.26,
+     "end": 125.95,
+     "score": 0.136,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 123.26,
+     "global_start": 123.26
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "tag": "",
+   "text": "By the silence of the night we cry",
+   "start": 125.68,
+   "end": 132.21,
+   "hand_start": 125.95,
+   "dev": -0.27,
+   "confidence": 0.178,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.54,
+   "global_start": 125.68,
+   "words": [
+    {
+     "w": "By",
+     "start": 125.68,
+     "end": 125.88,
+     "score": 0.012,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 125.68,
+     "global_start": 125.68
+    },
+    {
+     "w": "the",
+     "start": 125.88,
+     "end": 125.98,
+     "score": 0.112,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 125.88,
+     "global_start": 125.88
+    },
+    {
+     "w": "silence",
+     "start": 126.1,
+     "end": 127.02,
+     "score": 0.319,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 126.1,
+     "global_start": 126.1
+    },
+    {
+     "w": "of",
+     "start": 127.12,
+     "end": 127.22,
+     "score": 0.147,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 127.12,
+     "global_start": 127.12
+    },
+    {
+     "w": "the",
+     "start": 127.28,
+     "end": 127.42,
+     "score": 0.198,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 127.28,
+     "global_start": 127.28
+    },
+    {
+     "w": "night",
+     "start": 127.52,
+     "end": 128.34,
+     "score": 0.152,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 127.52,
+     "global_start": 127.52
+    },
+    {
+     "w": "we",
+     "start": 128.88,
+     "end": 129.06,
+     "score": 0.407,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 128.88,
+     "global_start": 128.88
+    },
+    {
+     "w": "cry",
+     "start": 129.32,
+     "end": 132.21,
+     "score": 0.074,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 129.32,
+     "global_start": 129.32
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "tag": "",
+   "text": "For the sake of the Ancient Ones we shall die",
+   "start": 132.06,
+   "end": 136.24,
+   "hand_start": 132.21,
+   "dev": -0.15,
+   "confidence": 0.347,
+   "source": "aligned",
+   "agree": 0.9,
+   "check": false,
+   "max_gap": 0.4,
+   "global_start": 132.06,
+   "words": [
+    {
+     "w": "For",
+     "start": 132.06,
+     "end": 132.2,
+     "score": 0.014,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 132.06,
+     "global_start": 132.06
+    },
+    {
+     "w": "the",
+     "start": 132.22,
+     "end": 132.32,
+     "score": 0.234,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 132.22,
+     "global_start": 132.22
+    },
+    {
+     "w": "sake",
+     "start": 132.42,
+     "end": 132.84,
+     "score": 0.347,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 132.42,
+     "global_start": 132.42
+    },
+    {
+     "w": "of",
+     "start": 132.92,
+     "end": 133.04,
+     "score": 0.657,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 132.92,
+     "global_start": 132.92
+    },
+    {
+     "w": "the",
+     "start": 133.1,
+     "end": 133.22,
+     "score": 0.495,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 133.1,
+     "global_start": 133.1
+    },
+    {
+     "w": "Ancient",
+     "start": 133.34,
+     "end": 133.92,
+     "score": 0.172,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 133.34,
+     "global_start": 133.34
+    },
+    {
+     "w": "Ones",
+     "start": 134.2,
+     "end": 134.5,
+     "score": 0.287,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 134.2,
+     "global_start": 134.2
+    },
+    {
+     "w": "we",
+     "start": 134.9,
+     "end": 135.04,
+     "score": 0.399,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 134.9,
+     "global_start": 134.9
+    },
+    {
+     "w": "shall",
+     "start": 135.28,
+     "end": 135.68,
+     "score": 0.631,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 135.28,
+     "global_start": 135.28
+    },
+    {
+     "w": "die",
+     "start": 135.78,
+     "end": 136.24,
+     "score": 0.231,
+     "agree": false,
+     "from": "context",
+     "context_start": 135.78,
+     "global_start": 135.78
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "tag": "",
+   "text": "Forever burning flames of your wisdom in my heart",
+   "start": 138.24,
+   "end": 144.88,
+   "hand_start": 138.72,
+   "dev": -0.48,
+   "confidence": 0.272,
+   "source": "aligned",
+   "agree": 0.778,
+   "check": false,
+   "max_gap": 0.56,
+   "global_start": 136.36,
+   "words": [
+    {
+     "w": "Forever",
+     "start": 138.24,
+     "end": 139.28,
+     "score": 0.14,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 136.36,
+     "global_start": 136.36
+    },
+    {
+     "w": "burning",
+     "start": 139.3,
+     "end": 139.66,
+     "score": 0.113,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 139.3,
+     "global_start": 139.3
+    },
+    {
+     "w": "flames",
+     "start": 139.66,
+     "end": 140.12,
+     "score": 0.37,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 139.66,
+     "global_start": 139.66
+    },
+    {
+     "w": "of",
+     "start": 140.16,
+     "end": 140.32,
+     "score": 0.342,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 140.16,
+     "global_start": 140.16
+    },
+    {
+     "w": "your",
+     "start": 140.34,
+     "end": 140.5,
+     "score": 0.077,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 140.34,
+     "global_start": 140.34
+    },
+    {
+     "w": "wisdom",
+     "start": 140.52,
+     "end": 140.96,
+     "score": 0.458,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 140.52,
+     "global_start": 140.52
+    },
+    {
+     "w": "in",
+     "start": 141.52,
+     "end": 141.64,
+     "score": 0.121,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 141.52,
+     "global_start": 141.52
+    },
+    {
+     "w": "my",
+     "start": 141.72,
+     "end": 142.02,
+     "score": 0.387,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 141.72,
+     "global_start": 141.72
+    },
+    {
+     "w": "heart",
+     "start": 142.1,
+     "end": 144.88,
+     "score": 0.441,
+     "agree": false,
+     "from": "context",
+     "context_start": 142.1,
+     "global_start": 142.1
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "tag": "",
+   "text": "In the rotten kingdoms as I agonize",
+   "start": 144.94,
+   "end": 150.84,
+   "hand_start": 144.98,
+   "dev": -0.04,
+   "confidence": 0.325,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.56,
+   "global_start": 144.94,
+   "words": [
+    {
+     "w": "In",
+     "start": 144.94,
+     "end": 145.04,
+     "score": 0.121,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 144.94,
+     "global_start": 144.94
+    },
+    {
+     "w": "the",
+     "start": 145.08,
+     "end": 145.18,
+     "score": 0.059,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 145.08,
+     "global_start": 145.08
+    },
+    {
+     "w": "rotten",
+     "start": 145.18,
+     "end": 145.76,
+     "score": 0.282,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 145.18,
+     "global_start": 145.18
+    },
+    {
+     "w": "kingdoms",
+     "start": 145.86,
+     "end": 146.52,
+     "score": 0.247,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 145.86,
+     "global_start": 145.86
+    },
+    {
+     "w": "as",
+     "start": 146.58,
+     "end": 146.9,
+     "score": 0.599,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 146.58,
+     "global_start": 146.58
+    },
+    {
+     "w": "I",
+     "start": 147.24,
+     "end": 147.28,
+     "score": 0.645,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 147.24,
+     "global_start": 147.24
+    },
+    {
+     "w": "agonize",
+     "start": 147.84,
+     "end": 150.84,
+     "score": 0.321,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 147.84,
+     "global_start": 147.84
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "tag": "",
+   "text": "Here I am calling upon your holy names",
+   "start": 180.54,
+   "end": 186.44,
+   "hand_start": 180.4,
+   "dev": 0.14,
+   "confidence": 0.199,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.2,
+   "global_start": 180.54,
+   "words": [
+    {
+     "w": "Here",
+     "start": 180.54,
+     "end": 180.98,
+     "score": 0.35,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 180.54,
+     "global_start": 180.54
+    },
+    {
+     "w": "I",
+     "start": 180.98,
+     "end": 181.02,
+     "score": 0.002,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 180.98,
+     "global_start": 180.98
+    },
+    {
+     "w": "am",
+     "start": 181.04,
+     "end": 181.22,
+     "score": 0.137,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 181.04,
+     "global_start": 181.04
+    },
+    {
+     "w": "calling",
+     "start": 181.3,
+     "end": 181.92,
+     "score": 0.202,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 181.3,
+     "global_start": 181.3
+    },
+    {
+     "w": "upon",
+     "start": 182.0,
+     "end": 182.52,
+     "score": 0.167,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 182.0,
+     "global_start": 182.0
+    },
+    {
+     "w": "your",
+     "start": 182.72,
+     "end": 182.94,
+     "score": 0.202,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 182.72,
+     "global_start": 182.72
+    },
+    {
+     "w": "holy",
+     "start": 182.94,
+     "end": 183.3,
+     "score": 0.251,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 182.94,
+     "global_start": 182.94
+    },
+    {
+     "w": "names",
+     "start": 183.44,
+     "end": 186.44,
+     "score": 0.279,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 183.44,
+     "global_start": 183.44
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "tag": "",
+   "text": "Cernunnos, the Horned one",
+   "start": 186.46,
+   "end": 189.62,
+   "hand_start": 186.55,
+   "dev": -0.09,
+   "confidence": 0.359,
+   "source": "aligned",
+   "agree": 0.75,
+   "check": false,
+   "max_gap": 0.14,
+   "global_start": 186.46,
+   "words": [
+    {
+     "w": "Cernunnos,",
+     "start": 186.46,
+     "end": 188.18,
+     "score": 0.228,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 186.46,
+     "global_start": 186.46
+    },
+    {
+     "w": "the",
+     "start": 188.32,
+     "end": 188.44,
+     "score": 0.301,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 188.32,
+     "global_start": 188.32
+    },
+    {
+     "w": "Horned",
+     "start": 188.58,
+     "end": 189.3,
+     "score": 0.268,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 188.58,
+     "global_start": 188.58
+    },
+    {
+     "w": "one",
+     "start": 189.3,
+     "end": 189.62,
+     "score": 0.639,
+     "agree": false,
+     "from": "context",
+     "context_start": 189.3,
+     "global_start": 189.3
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "tag": "",
+   "text": "Aradia, my lady of the Moon",
+   "start": 190.5,
+   "end": 193.24,
+   "hand_start": 190.94,
+   "dev": -0.44,
+   "confidence": 0.283,
+   "source": "aligned",
+   "agree": 0.833,
+   "check": false,
+   "max_gap": 0.52,
+   "global_start": 190.0,
+   "words": [
+    {
+     "w": "Aradia,",
+     "start": 190.5,
+     "end": 190.9,
+     "score": 0.067,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 190.0,
+     "global_start": 190.0
+    },
+    {
+     "w": "my",
+     "start": 191.42,
+     "end": 191.7,
+     "score": 0.33,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 191.42,
+     "global_start": 191.42
+    },
+    {
+     "w": "lady",
+     "start": 191.88,
+     "end": 192.4,
+     "score": 0.395,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 191.88,
+     "global_start": 191.88
+    },
+    {
+     "w": "of",
+     "start": 192.62,
+     "end": 192.9,
+     "score": 0.709,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 192.62,
+     "global_start": 192.62
+    },
+    {
+     "w": "the",
+     "start": 193.34,
+     "end": 193.48,
+     "score": 0.195,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 193.34,
+     "global_start": 193.34
+    },
+    {
+     "w": "Moon",
+     "start": 193.52,
+     "end": 193.24,
+     "score": 0.002,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 193.52,
+     "global_start": 193.52
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "tag": "",
+   "text": "Be present I pray thee",
+   "start": 193.34,
+   "end": 198.62,
+   "hand_start": 193.24,
+   "dev": 0.1,
+   "confidence": 0.356,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.32,
+   "global_start": 193.62,
+   "words": [
+    {
+     "w": "Be",
+     "start": 193.34,
+     "end": 193.48,
+     "score": 0.32,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 193.62,
+     "global_start": 193.62
+    },
+    {
+     "w": "present",
+     "start": 193.68,
+     "end": 194.54,
+     "score": 0.914,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 193.68,
+     "global_start": 193.68
+    },
+    {
+     "w": "I",
+     "start": 194.86,
+     "end": 194.9,
+     "score": 0.045,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 194.86,
+     "global_start": 194.86
+    },
+    {
+     "w": "pray",
+     "start": 195.04,
+     "end": 195.5,
+     "score": 0.372,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 195.04,
+     "global_start": 195.04
+    },
+    {
+     "w": "thee",
+     "start": 195.62,
+     "end": 198.62,
+     "score": 0.131,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 195.62,
+     "global_start": 195.62
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "tag": "",
+   "text": "Cernunnos, the Horned one",
+   "start": 199.3,
+   "end": 202.37,
+   "hand_start": 199.3,
+   "dev": 0.0,
+   "confidence": 0.124,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.44,
+   "global_start": 199.3,
+   "words": [
+    {
+     "w": "Cernunnos,",
+     "start": 199.3,
+     "end": 200.9,
+     "score": 0.162,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 199.3,
+     "global_start": 199.3
+    },
+    {
+     "w": "the",
+     "start": 201.0,
+     "end": 201.54,
+     "score": 0.054,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 201.0,
+     "global_start": 201.0
+    },
+    {
+     "w": "Horned",
+     "start": 201.98,
+     "end": 202.6,
+     "score": 0.167,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 201.98,
+     "global_start": 201.98
+    },
+    {
+     "w": "one",
+     "start": 202.68,
+     "end": 202.37,
+     "score": 0.115,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 202.68,
+     "global_start": 202.68
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "tag": "",
+   "text": "Aradia, my lady of the Moon",
+   "start": 202.37,
+   "end": 206.09,
+   "hand_start": 202.37,
+   "dev": 0.0,
+   "confidence": 0.236,
+   "source": "hand",
+   "agree": 0.5,
+   "check": true,
+   "max_gap": 0.8,
+   "global_start": 203.16,
+   "words": [
+    {
+     "w": "Aradia,",
+     "start": 203.16,
+     "end": 203.28,
+     "score": 0.179,
+     "agree": false,
+     "from": "context",
+     "context_start": 203.16,
+     "global_start": 203.16
+    },
+    {
+     "w": "my",
+     "start": 203.28,
+     "end": 203.52,
+     "score": 0.024,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 203.88,
+     "global_start": 203.88
+    },
+    {
+     "w": "lady",
+     "start": 204.32,
+     "end": 204.68,
+     "score": 0.498,
+     "agree": false,
+     "from": "context",
+     "context_start": 204.32,
+     "global_start": 204.32
+    },
+    {
+     "w": "of",
+     "start": 204.7,
+     "end": 204.86,
+     "score": 0.271,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 204.7,
+     "global_start": 204.7
+    },
+    {
+     "w": "the",
+     "start": 204.96,
+     "end": 205.18,
+     "score": 0.267,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 204.76,
+     "global_start": 204.76
+    },
+    {
+     "w": "Moon",
+     "start": 205.36,
+     "end": 206.09,
+     "score": 0.176,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 205.06,
+     "global_start": 205.06
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "tag": "",
+   "text": "As my will, so mote it be!",
+   "start": 206.22,
+   "end": 208.48,
+   "hand_start": 206.09,
+   "dev": 0.13,
+   "confidence": 0.335,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 206.22,
+   "words": [
+    {
+     "w": "As",
+     "start": 206.22,
+     "end": 206.42,
+     "score": 0.448,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 206.22,
+     "global_start": 206.22
+    },
+    {
+     "w": "my",
+     "start": 206.5,
+     "end": 206.72,
+     "score": 0.919,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 206.5,
+     "global_start": 206.5
+    },
+    {
+     "w": "will,",
+     "start": 206.84,
+     "end": 207.26,
+     "score": 0.276,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 206.84,
+     "global_start": 206.84
+    },
+    {
+     "w": "so",
+     "start": 207.52,
+     "end": 207.64,
+     "score": 0.149,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 207.52,
+     "global_start": 207.52
+    },
+    {
+     "w": "mote",
+     "start": 207.72,
+     "end": 208.12,
+     "score": 0.299,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 207.72,
+     "global_start": 207.72
+    },
+    {
+     "w": "it",
+     "start": 208.14,
+     "end": 208.2,
+     "score": 0.16,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 208.14,
+     "global_start": 208.14
+    },
+    {
+     "w": "be!",
+     "start": 208.32,
+     "end": 208.48,
+     "score": 0.093,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 208.26,
+     "global_start": 208.26
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "tag": "",
+   "text": "Cernunnos, the Horned one",
+   "start": 212.58,
+   "end": 215.28,
+   "hand_start": 212.13,
+   "dev": 0.45,
+   "confidence": 0.099,
+   "source": "aligned",
+   "agree": 0.75,
+   "check": false,
+   "max_gap": 0.08,
+   "global_start": 208.32,
+   "words": [
+    {
+     "w": "Cernunnos,",
+     "start": 212.58,
+     "end": 213.64,
+     "score": 0.09,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 208.32,
+     "global_start": 208.32
+    },
+    {
+     "w": "the",
+     "start": 213.72,
+     "end": 213.78,
+     "score": 0.03,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 213.72,
+     "global_start": 213.72
+    },
+    {
+     "w": "Horned",
+     "start": 213.78,
+     "end": 214.46,
+     "score": 0.16,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 213.78,
+     "global_start": 213.78
+    },
+    {
+     "w": "one",
+     "start": 214.52,
+     "end": 215.28,
+     "score": 0.117,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 214.52,
+     "global_start": 214.52
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "tag": "",
+   "text": "Aradia, my lady of the Moon",
+   "start": 215.34,
+   "end": 221.8,
+   "hand_start": 215.28,
+   "dev": 0.06,
+   "confidence": 0.438,
+   "source": "aligned",
+   "agree": 0.667,
+   "check": false,
+   "max_gap": 0.7,
+   "global_start": 215.52,
+   "words": [
+    {
+     "w": "Aradia,",
+     "start": 215.34,
+     "end": 216.24,
+     "score": 0.503,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 215.52,
+     "global_start": 215.52
+    },
+    {
+     "w": "my",
+     "start": 216.84,
+     "end": 217.08,
+     "score": 0.379,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 216.84,
+     "global_start": 216.84
+    },
+    {
+     "w": "lady",
+     "start": 217.1,
+     "end": 217.56,
+     "score": 0.494,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 217.1,
+     "global_start": 217.1
+    },
+    {
+     "w": "of",
+     "start": 218.26,
+     "end": 218.46,
+     "score": 0.572,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 218.26,
+     "global_start": 218.26
+    },
+    {
+     "w": "the",
+     "start": 218.52,
+     "end": 218.68,
+     "score": 0.431,
+     "agree": false,
+     "from": "context",
+     "context_start": 218.52,
+     "global_start": 218.52
+    },
+    {
+     "w": "Moon",
+     "start": 218.8,
+     "end": 221.8,
+     "score": 0.247,
+     "agree": false,
+     "from": "context",
+     "context_start": 218.8,
+     "global_start": 218.8
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "tag": "",
+   "text": "When the lost temples rise again",
+   "start": 232.84,
+   "end": 237.86,
+   "hand_start": 232.76,
+   "dev": 0.08,
+   "confidence": 0.279,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.18,
+   "global_start": 232.84,
+   "words": [
+    {
+     "w": "When",
+     "start": 232.84,
+     "end": 233.06,
+     "score": 0.263,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 232.84,
+     "global_start": 232.84
+    },
+    {
+     "w": "the",
+     "start": 233.08,
+     "end": 233.18,
+     "score": 0.431,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 233.08,
+     "global_start": 233.08
+    },
+    {
+     "w": "lost",
+     "start": 233.2,
+     "end": 233.48,
+     "score": 0.301,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 233.2,
+     "global_start": 233.2
+    },
+    {
+     "w": "temples",
+     "start": 233.52,
+     "end": 234.12,
+     "score": 0.268,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 233.52,
+     "global_start": 233.52
+    },
+    {
+     "w": "rise",
+     "start": 234.28,
+     "end": 234.68,
+     "score": 0.194,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 234.28,
+     "global_start": 234.28
+    },
+    {
+     "w": "again",
+     "start": 234.86,
+     "end": 237.86,
+     "score": 0.216,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 234.64,
+     "global_start": 234.64
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "tag": "",
+   "text": "When the fading of so many million stars is paid for",
+   "start": 239.04,
+   "end": 243.0,
+   "hand_start": 239.18,
+   "dev": -0.14,
+   "confidence": 0.647,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.48,
+   "global_start": 239.04,
+   "words": [
+    {
+     "w": "When",
+     "start": 239.04,
+     "end": 239.24,
+     "score": 0.373,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 239.04,
+     "global_start": 239.04
+    },
+    {
+     "w": "the",
+     "start": 239.28,
+     "end": 239.38,
+     "score": 0.429,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 239.28,
+     "global_start": 239.28
+    },
+    {
+     "w": "fading",
+     "start": 239.46,
+     "end": 239.94,
+     "score": 0.457,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 239.46,
+     "global_start": 239.46
+    },
+    {
+     "w": "of",
+     "start": 240.02,
+     "end": 240.16,
+     "score": 0.942,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 240.02,
+     "global_start": 240.02
+    },
+    {
+     "w": "so",
+     "start": 240.64,
+     "end": 240.78,
+     "score": 0.868,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 240.64,
+     "global_start": 240.64
+    },
+    {
+     "w": "many",
+     "start": 240.92,
+     "end": 241.16,
+     "score": 0.851,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 240.92,
+     "global_start": 240.92
+    },
+    {
+     "w": "million",
+     "start": 241.2,
+     "end": 241.56,
+     "score": 0.482,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 241.2,
+     "global_start": 241.2
+    },
+    {
+     "w": "stars",
+     "start": 241.74,
+     "end": 242.18,
+     "score": 0.869,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 241.74,
+     "global_start": 241.74
+    },
+    {
+     "w": "is",
+     "start": 242.26,
+     "end": 242.38,
+     "score": 0.709,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 242.26,
+     "global_start": 242.26
+    },
+    {
+     "w": "paid",
+     "start": 242.42,
+     "end": 242.7,
+     "score": 0.482,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 242.42,
+     "global_start": 242.42
+    },
+    {
+     "w": "for",
+     "start": 242.76,
+     "end": 243.0,
+     "score": 0.653,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 242.76,
+     "global_start": 242.76
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "tag": "",
+   "text": "And when the majestic days of the past be with us",
+   "start": 245.7,
+   "end": 248.98,
+   "hand_start": 245.83,
+   "dev": -0.13,
+   "confidence": 0.445,
+   "source": "aligned",
+   "agree": 0.909,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 245.7,
+   "words": [
+    {
+     "w": "And",
+     "start": 245.7,
+     "end": 245.86,
+     "score": 0.385,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 245.7,
+     "global_start": 245.7
+    },
+    {
+     "w": "when",
+     "start": 245.96,
+     "end": 246.18,
+     "score": 0.226,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 245.96,
+     "global_start": 245.96
+    },
+    {
+     "w": "the",
+     "start": 246.2,
+     "end": 246.3,
+     "score": 0.21,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 246.2,
+     "global_start": 246.2
+    },
+    {
+     "w": "majestic",
+     "start": 246.36,
+     "end": 247.02,
+     "score": 0.74,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 246.36,
+     "global_start": 246.36
+    },
+    {
+     "w": "days",
+     "start": 247.04,
+     "end": 247.24,
+     "score": 0.401,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 247.04,
+     "global_start": 247.04
+    },
+    {
+     "w": "of",
+     "start": 247.32,
+     "end": 247.44,
+     "score": 0.776,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 247.32,
+     "global_start": 247.32
+    },
+    {
+     "w": "the",
+     "start": 247.48,
+     "end": 247.58,
+     "score": 0.465,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 247.48,
+     "global_start": 247.48
+    },
+    {
+     "w": "past",
+     "start": 247.64,
+     "end": 248.04,
+     "score": 0.375,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 247.64,
+     "global_start": 247.64
+    },
+    {
+     "w": "be",
+     "start": 248.3,
+     "end": 248.44,
+     "score": 0.346,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 248.3,
+     "global_start": 248.3
+    },
+    {
+     "w": "with",
+     "start": 248.5,
+     "end": 248.72,
+     "score": 0.473,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 248.5,
+     "global_start": 248.5
+    },
+    {
+     "w": "us",
+     "start": 248.72,
+     "end": 248.98,
+     "score": 0.494,
+     "agree": false,
+     "from": "context",
+     "context_start": 248.72,
+     "global_start": 248.72
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "tag": "",
+   "text": "I shall rest",
+   "start": 252.14,
+   "end": 252.9,
+   "hand_start": 252.25,
+   "dev": -0.11,
+   "confidence": 0.916,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 252.14,
+   "words": [
+    {
+     "w": "I",
+     "start": 252.14,
+     "end": 252.18,
+     "score": 0.964,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 252.14,
+     "global_start": 252.14
+    },
+    {
+     "w": "shall",
+     "start": 252.22,
+     "end": 252.44,
+     "score": 0.807,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 252.22,
+     "global_start": 252.22
+    },
+    {
+     "w": "rest",
+     "start": 252.54,
+     "end": 252.9,
+     "score": 0.978,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 252.54,
+     "global_start": 252.54
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "tag": "",
+   "text": "Forever in darkness...",
+   "start": 254.95,
+   "end": 259.82,
+   "hand_start": 254.95,
+   "dev": 0.0,
+   "confidence": 0.327,
+   "source": "hand",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.48,
+   "global_start": 254.5,
+   "words": [
+    {
+     "w": "Forever",
+     "start": 255.74,
+     "end": 256.14,
+     "score": 0.484,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 255.74,
+     "global_start": 254.5
+    },
+    {
+     "w": "in",
+     "start": 256.14,
+     "end": 256.34,
+     "score": 0.194,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 256.14,
+     "global_start": 256.14
+    },
+    {
+     "w": "darkness...",
+     "start": 256.82,
+     "end": 259.82,
+     "score": 0.304,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 256.82,
+     "global_start": 256.82
+    }
+   ]
+  }
+ ]
+}

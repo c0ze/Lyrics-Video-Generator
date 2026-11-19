@@ -1,0 +1,2410 @@
+{
+ "title": "The Ascending",
+ "audio": "05 The Ascending.flac",
+ "source_lrc": "05 The Ascending.lrc",
+ "method": "htdemucs vocal stem -> torchaudio MMS_FA forced alignment, each line inside its hand-stamped window, checked by a pass with each line's neighbours in a wider window",
+ "generated": "2026-11-20",
+ "units": "seconds",
+ "notes": "start/end: aligned onset/offset (line start falls back to hand_start when its words do not agree between the two passes). hand_start: the hand-stamped LRC time. dev = start - hand_start. score/confidence: mean CTC posterior (0..1); sung vowels score low even when placed right. agree: the anchored and the context pass put the word start within 0.35 s; rating comes from the share of agreeing words.",
+ "confidence": 0.362,
+ "rating": "medium",
+ "summary": {
+  "lines": 37,
+  "words": 175,
+  "mean_word_score": 0.336,
+  "word_agreement": 0.88,
+  "line_agreement": 0.757,
+  "line_median_offset": 0.21,
+  "check_lines": [
+   9,
+   18,
+   19,
+   21,
+   24,
+   27
+  ],
+  "ok_words": 0.817,
+  "confidence": "medium"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "tag": "",
+   "text": "So the Mystery of the unknown",
+   "start": 72.06,
+   "end": 75.59,
+   "hand_start": 72.14,
+   "dev": -0.08,
+   "confidence": 0.219,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 2.26,
+   "words": [
+    {
+     "w": "So",
+     "start": 72.06,
+     "end": 72.2,
+     "score": 0.414,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 72.06,
+     "global_start": 2.26
+    },
+    {
+     "w": "the",
+     "start": 72.26,
+     "end": 72.46,
+     "score": 0.022,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 72.26,
+     "global_start": 3.82
+    },
+    {
+     "w": "Mystery",
+     "start": 72.56,
+     "end": 73.26,
+     "score": 0.386,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 72.56,
+     "global_start": 4.24
+    },
+    {
+     "w": "of",
+     "start": 73.52,
+     "end": 73.86,
+     "score": 0.291,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 73.52,
+     "global_start": 14.04
+    },
+    {
+     "w": "the",
+     "start": 73.96,
+     "end": 74.12,
+     "score": 0.137,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 73.96,
+     "global_start": 15.5
+    },
+    {
+     "w": "unknown",
+     "start": 74.36,
+     "end": 75.59,
+     "score": 0.062,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 74.36,
+     "global_start": 17.92
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "tag": "",
+   "text": "took me to a kingdom",
+   "start": 75.78,
+   "end": 77.48,
+   "hand_start": 75.59,
+   "dev": 0.19,
+   "confidence": 0.376,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.2,
+   "global_start": 72.9,
+   "words": [
+    {
+     "w": "took",
+     "start": 75.78,
+     "end": 76.04,
+     "score": 0.123,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 75.78,
+     "global_start": 72.9
+    },
+    {
+     "w": "me",
+     "start": 76.04,
+     "end": 76.18,
+     "score": 0.253,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 76.04,
+     "global_start": 76.04
+    },
+    {
+     "w": "to",
+     "start": 76.38,
+     "end": 76.5,
+     "score": 0.42,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 76.38,
+     "global_start": 76.38
+    },
+    {
+     "w": "a",
+     "start": 76.56,
+     "end": 76.6,
+     "score": 0.785,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 76.56,
+     "global_start": 76.56
+    },
+    {
+     "w": "kingdom",
+     "start": 76.64,
+     "end": 77.48,
+     "score": 0.3,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 76.64,
+     "global_start": 76.64
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "tag": "",
+   "text": "where death is my longing",
+   "start": 78.72,
+   "end": 82.18,
+   "hand_start": 78.74,
+   "dev": -0.02,
+   "confidence": 0.489,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 78.72,
+   "words": [
+    {
+     "w": "where",
+     "start": 78.72,
+     "end": 79.02,
+     "score": 0.62,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 78.72,
+     "global_start": 78.72
+    },
+    {
+     "w": "death",
+     "start": 79.14,
+     "end": 79.48,
+     "score": 0.301,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 79.14,
+     "global_start": 79.14
+    },
+    {
+     "w": "is",
+     "start": 79.52,
+     "end": 79.86,
+     "score": 0.643,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 79.52,
+     "global_start": 79.52
+    },
+    {
+     "w": "my",
+     "start": 79.96,
+     "end": 80.3,
+     "score": 0.213,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 79.96,
+     "global_start": 79.96
+    },
+    {
+     "w": "longing",
+     "start": 80.42,
+     "end": 82.18,
+     "score": 0.667,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 80.42,
+     "global_start": 80.42
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "tag": "",
+   "text": "not a destiny",
+   "start": 82.46,
+   "end": 83.88,
+   "hand_start": 82.18,
+   "dev": 0.28,
+   "confidence": 0.612,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 82.46,
+   "words": [
+    {
+     "w": "not",
+     "start": 82.46,
+     "end": 82.74,
+     "score": 0.355,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 82.46,
+     "global_start": 82.46
+    },
+    {
+     "w": "a",
+     "start": 82.78,
+     "end": 82.82,
+     "score": 0.935,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 82.78,
+     "global_start": 82.78
+    },
+    {
+     "w": "destiny",
+     "start": 83.08,
+     "end": 83.88,
+     "score": 0.547,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 83.08,
+     "global_start": 83.08
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "tag": "",
+   "text": "Behold the power of my",
+   "start": 85.38,
+   "end": 88.26,
+   "hand_start": 85.32,
+   "dev": 0.06,
+   "confidence": 0.468,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.16,
+   "global_start": 85.38,
+   "words": [
+    {
+     "w": "Behold",
+     "start": 85.38,
+     "end": 86.12,
+     "score": 0.548,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 85.38,
+     "global_start": 85.38
+    },
+    {
+     "w": "the",
+     "start": 86.2,
+     "end": 86.32,
+     "score": 0.651,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 86.2,
+     "global_start": 86.2
+    },
+    {
+     "w": "power",
+     "start": 86.46,
+     "end": 87.26,
+     "score": 0.622,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 86.46,
+     "global_start": 86.46
+    },
+    {
+     "w": "of",
+     "start": 87.42,
+     "end": 87.72,
+     "score": 0.355,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 87.42,
+     "global_start": 87.42
+    },
+    {
+     "w": "my",
+     "start": 87.86,
+     "end": 88.26,
+     "score": 0.166,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 87.86,
+     "global_start": 87.86
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "tag": "",
+   "text": "visions through the mist of sorrow",
+   "start": 89.18,
+   "end": 91.46,
+   "hand_start": 89.07,
+   "dev": 0.11,
+   "confidence": 0.386,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.08,
+   "global_start": 89.18,
+   "words": [
+    {
+     "w": "visions",
+     "start": 89.18,
+     "end": 89.74,
+     "score": 0.729,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 89.18,
+     "global_start": 89.18
+    },
+    {
+     "w": "through",
+     "start": 89.78,
+     "end": 90.0,
+     "score": 0.197,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 89.78,
+     "global_start": 89.78
+    },
+    {
+     "w": "the",
+     "start": 90.0,
+     "end": 90.12,
+     "score": 0.168,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.0,
+     "global_start": 90.0
+    },
+    {
+     "w": "mist",
+     "start": 90.16,
+     "end": 90.44,
+     "score": 0.473,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.16,
+     "global_start": 90.16
+    },
+    {
+     "w": "of",
+     "start": 90.52,
+     "end": 90.74,
+     "score": 0.422,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.52,
+     "global_start": 90.52
+    },
+    {
+     "w": "sorrow",
+     "start": 90.8,
+     "end": 91.46,
+     "score": 0.327,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.8,
+     "global_start": 90.8
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "tag": "",
+   "text": "And hear the whispers of the",
+   "start": 91.64,
+   "end": 95.6,
+   "hand_start": 92.13,
+   "dev": -0.49,
+   "confidence": 0.285,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.28,
+   "global_start": 91.44,
+   "words": [
+    {
+     "w": "And",
+     "start": 91.64,
+     "end": 92.48,
+     "score": 0.106,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 91.44,
+     "global_start": 91.44
+    },
+    {
+     "w": "hear",
+     "start": 92.48,
+     "end": 92.82,
+     "score": 0.322,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 92.48,
+     "global_start": 92.48
+    },
+    {
+     "w": "the",
+     "start": 92.9,
+     "end": 93.02,
+     "score": 0.241,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 92.9,
+     "global_start": 92.9
+    },
+    {
+     "w": "whispers",
+     "start": 93.3,
+     "end": 94.22,
+     "score": 0.522,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 93.3,
+     "global_start": 93.3
+    },
+    {
+     "w": "of",
+     "start": 94.32,
+     "end": 94.5,
+     "score": 0.307,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 94.32,
+     "global_start": 94.32
+    },
+    {
+     "w": "the",
+     "start": 94.6,
+     "end": 95.6,
+     "score": 0.21,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 94.6,
+     "global_start": 94.6
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "tag": "",
+   "text": "revealing words",
+   "start": 95.7,
+   "end": 98.36,
+   "hand_start": 95.6,
+   "dev": 0.1,
+   "confidence": 0.414,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.44,
+   "global_start": 95.7,
+   "words": [
+    {
+     "w": "revealing",
+     "start": 95.7,
+     "end": 97.0,
+     "score": 0.216,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 95.7,
+     "global_start": 95.7
+    },
+    {
+     "w": "words",
+     "start": 97.44,
+     "end": 98.36,
+     "score": 0.613,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 97.44,
+     "global_start": 97.44
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "tag": "",
+   "text": "Ascend the throne of my demise",
+   "start": 135.58,
+   "end": 139.28,
+   "hand_start": 135.58,
+   "dev": 0.0,
+   "confidence": 0.11,
+   "source": "hand",
+   "agree": 0.0,
+   "check": true,
+   "max_gap": 0.14,
+   "global_start": 100.76,
+   "words": [
+    {
+     "w": "Ascend",
+     "start": 135.58,
+     "end": 136.14,
+     "score": 0.092,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 101.38,
+     "global_start": 100.76
+    },
+    {
+     "w": "the",
+     "start": 136.28,
+     "end": 136.4,
+     "score": 0.086,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 113.76,
+     "global_start": 102.94
+    },
+    {
+     "w": "throne",
+     "start": 136.48,
+     "end": 136.8,
+     "score": 0.061,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 113.96,
+     "global_start": 103.88
+    },
+    {
+     "w": "of",
+     "start": 136.8,
+     "end": 137.16,
+     "score": 0.106,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 119.08,
+     "global_start": 105.84
+    },
+    {
+     "w": "my",
+     "start": 137.26,
+     "end": 137.58,
+     "score": 0.172,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 119.22,
+     "global_start": 107.32
+    },
+    {
+     "w": "demise",
+     "start": 137.66,
+     "end": 139.28,
+     "score": 0.145,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 119.92,
+     "global_start": 107.56
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "tag": "",
+   "text": "With the purest hate of my essence",
+   "start": 139.18,
+   "end": 142.41,
+   "hand_start": 139.28,
+   "dev": -0.1,
+   "confidence": 0.178,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.06,
+   "global_start": 110.0,
+   "words": [
+    {
+     "w": "With",
+     "start": 139.18,
+     "end": 139.4,
+     "score": 0.139,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 139.18,
+     "global_start": 110.0
+    },
+    {
+     "w": "the",
+     "start": 139.4,
+     "end": 139.5,
+     "score": 0.08,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 139.4,
+     "global_start": 111.8
+    },
+    {
+     "w": "purest",
+     "start": 139.56,
+     "end": 140.4,
+     "score": 0.121,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 139.56,
+     "global_start": 112.6
+    },
+    {
+     "w": "hate",
+     "start": 140.4,
+     "end": 140.82,
+     "score": 0.121,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 140.4,
+     "global_start": 113.78
+    },
+    {
+     "w": "of",
+     "start": 140.84,
+     "end": 141.0,
+     "score": 0.223,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 140.84,
+     "global_start": 115.28
+    },
+    {
+     "w": "my",
+     "start": 141.02,
+     "end": 141.26,
+     "score": 0.217,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 141.02,
+     "global_start": 116.18
+    },
+    {
+     "w": "essence",
+     "start": 141.28,
+     "end": 142.41,
+     "score": 0.343,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 141.28,
+     "global_start": 116.64
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "tag": "",
+   "text": "Melancholy sounds of pain",
+   "start": 142.32,
+   "end": 145.58,
+   "hand_start": 142.41,
+   "dev": -0.09,
+   "confidence": 0.338,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.3,
+   "global_start": 119.8,
+   "words": [
+    {
+     "w": "Melancholy",
+     "start": 142.32,
+     "end": 143.04,
+     "score": 0.501,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 142.32,
+     "global_start": 119.8
+    },
+    {
+     "w": "sounds",
+     "start": 143.1,
+     "end": 143.56,
+     "score": 0.271,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 143.1,
+     "global_start": 138.56
+    },
+    {
+     "w": "of",
+     "start": 143.62,
+     "end": 143.82,
+     "score": 0.308,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 143.62,
+     "global_start": 140.84
+    },
+    {
+     "w": "pain",
+     "start": 144.12,
+     "end": 145.58,
+     "score": 0.271,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 144.12,
+     "global_start": 141.02
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "tag": "",
+   "text": "spread from the very depths of my heart",
+   "start": 145.38,
+   "end": 150.36,
+   "hand_start": 145.58,
+   "dev": -0.2,
+   "confidence": 0.116,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.2,
+   "global_start": 141.4,
+   "words": [
+    {
+     "w": "spread",
+     "start": 145.38,
+     "end": 145.68,
+     "score": 0.098,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 145.38,
+     "global_start": 141.4
+    },
+    {
+     "w": "from",
+     "start": 145.7,
+     "end": 145.86,
+     "score": 0.127,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 145.7,
+     "global_start": 142.74
+    },
+    {
+     "w": "the",
+     "start": 145.88,
+     "end": 146.0,
+     "score": 0.013,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 145.88,
+     "global_start": 144.12
+    },
+    {
+     "w": "very",
+     "start": 146.2,
+     "end": 146.52,
+     "score": 0.184,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 146.2,
+     "global_start": 144.74
+    },
+    {
+     "w": "depths",
+     "start": 146.6,
+     "end": 146.96,
+     "score": 0.173,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 146.6,
+     "global_start": 145.88
+    },
+    {
+     "w": "of",
+     "start": 146.98,
+     "end": 147.04,
+     "score": 0.019,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 146.98,
+     "global_start": 146.98
+    },
+    {
+     "w": "my",
+     "start": 147.12,
+     "end": 147.24,
+     "score": 0.115,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 147.12,
+     "global_start": 147.12
+    },
+    {
+     "w": "heart",
+     "start": 147.36,
+     "end": 150.36,
+     "score": 0.202,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 147.22,
+     "global_start": 147.22
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "tag": "",
+   "text": "As I greet the new world of mine",
+   "start": 151.16,
+   "end": 155.92,
+   "hand_start": 151.23,
+   "dev": -0.07,
+   "confidence": 0.376,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 151.16,
+   "words": [
+    {
+     "w": "As",
+     "start": 151.16,
+     "end": 151.34,
+     "score": 0.369,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 151.16,
+     "global_start": 151.16
+    },
+    {
+     "w": "I",
+     "start": 151.46,
+     "end": 151.5,
+     "score": 0.611,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 151.46,
+     "global_start": 151.46
+    },
+    {
+     "w": "greet",
+     "start": 151.52,
+     "end": 151.96,
+     "score": 0.308,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 151.52,
+     "global_start": 151.52
+    },
+    {
+     "w": "the",
+     "start": 152.08,
+     "end": 152.18,
+     "score": 0.429,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 152.08,
+     "global_start": 152.08
+    },
+    {
+     "w": "new",
+     "start": 152.18,
+     "end": 152.3,
+     "score": 0.006,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 152.18,
+     "global_start": 152.18
+    },
+    {
+     "w": "world",
+     "start": 152.3,
+     "end": 152.66,
+     "score": 0.604,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 152.3,
+     "global_start": 152.3
+    },
+    {
+     "w": "of",
+     "start": 152.7,
+     "end": 152.84,
+     "score": 0.397,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 152.7,
+     "global_start": 152.7
+    },
+    {
+     "w": "mine",
+     "start": 152.92,
+     "end": 155.92,
+     "score": 0.286,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 152.92,
+     "global_start": 152.92
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "tag": "",
+   "text": "The art of darkness,",
+   "start": 157.28,
+   "end": 159.7,
+   "hand_start": 157.59,
+   "dev": -0.31,
+   "confidence": 0.336,
+   "source": "aligned",
+   "agree": 0.75,
+   "check": false,
+   "max_gap": 0.22,
+   "global_start": 153.84,
+   "words": [
+    {
+     "w": "The",
+     "start": 157.28,
+     "end": 157.4,
+     "score": 0.115,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 153.84,
+     "global_start": 153.84
+    },
+    {
+     "w": "art",
+     "start": 157.62,
+     "end": 157.82,
+     "score": 0.344,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 157.62,
+     "global_start": 157.62
+    },
+    {
+     "w": "of",
+     "start": 157.9,
+     "end": 158.28,
+     "score": 0.474,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 157.9,
+     "global_start": 157.9
+    },
+    {
+     "w": "darkness,",
+     "start": 158.4,
+     "end": 159.7,
+     "score": 0.413,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 158.4,
+     "global_start": 158.4
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "tag": "",
+   "text": "the wisdom of my roots I gain",
+   "start": 159.76,
+   "end": 163.7,
+   "hand_start": 159.7,
+   "dev": 0.06,
+   "confidence": 0.152,
+   "source": "aligned",
+   "agree": 0.857,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 159.76,
+   "words": [
+    {
+     "w": "the",
+     "start": 159.76,
+     "end": 159.88,
+     "score": 0.232,
+     "agree": false,
+     "from": "context",
+     "context_start": 159.76,
+     "global_start": 159.76
+    },
+    {
+     "w": "wisdom",
+     "start": 159.96,
+     "end": 160.3,
+     "score": 0.19,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 159.96,
+     "global_start": 159.96
+    },
+    {
+     "w": "of",
+     "start": 160.36,
+     "end": 160.48,
+     "score": 0.135,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 160.36,
+     "global_start": 160.36
+    },
+    {
+     "w": "my",
+     "start": 160.52,
+     "end": 160.7,
+     "score": 0.174,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 160.52,
+     "global_start": 160.52
+    },
+    {
+     "w": "roots",
+     "start": 160.76,
+     "end": 161.24,
+     "score": 0.19,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 160.76,
+     "global_start": 160.76
+    },
+    {
+     "w": "I",
+     "start": 161.3,
+     "end": 161.34,
+     "score": 0.005,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 161.3,
+     "global_start": 161.3
+    },
+    {
+     "w": "gain",
+     "start": 161.46,
+     "end": 163.7,
+     "score": 0.138,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 161.46,
+     "global_start": 161.46
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "tag": "",
+   "text": "Thus I'm to blame for these ?",
+   "start": 163.58,
+   "end": 168.26,
+   "hand_start": 163.7,
+   "dev": -0.12,
+   "confidence": 0.132,
+   "source": "aligned",
+   "agree": 0.833,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 163.58,
+   "words": [
+    {
+     "w": "Thus",
+     "start": 163.58,
+     "end": 163.82,
+     "score": 0.1,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 163.58,
+     "global_start": 163.58
+    },
+    {
+     "w": "I'm",
+     "start": 163.86,
+     "end": 164.04,
+     "score": 0.004,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 163.86,
+     "global_start": 163.86
+    },
+    {
+     "w": "to",
+     "start": 164.04,
+     "end": 164.16,
+     "score": 0.155,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 164.04,
+     "global_start": 164.04
+    },
+    {
+     "w": "blame",
+     "start": 164.28,
+     "end": 164.82,
+     "score": 0.198,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 164.28,
+     "global_start": 164.28
+    },
+    {
+     "w": "for",
+     "start": 164.86,
+     "end": 165.16,
+     "score": 0.198,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 164.86,
+     "global_start": 164.86
+    },
+    {
+     "w": "these ?",
+     "start": 165.26,
+     "end": 168.26,
+     "score": 0.136,
+     "agree": false,
+     "from": "context",
+     "context_start": 165.26,
+     "global_start": 165.26
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "tag": "",
+   "text": "Then I shall cast my spell",
+   "start": 169.78,
+   "end": 174.07,
+   "hand_start": 170.04,
+   "dev": -0.26,
+   "confidence": 0.199,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.88,
+   "global_start": 169.78,
+   "words": [
+    {
+     "w": "Then",
+     "start": 169.78,
+     "end": 170.02,
+     "score": 0.086,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 169.78,
+     "global_start": 169.78
+    },
+    {
+     "w": "I",
+     "start": 170.08,
+     "end": 170.12,
+     "score": 0.007,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 170.08,
+     "global_start": 170.08
+    },
+    {
+     "w": "shall",
+     "start": 170.3,
+     "end": 170.68,
+     "score": 0.146,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 170.3,
+     "global_start": 170.3
+    },
+    {
+     "w": "cast",
+     "start": 170.88,
+     "end": 171.58,
+     "score": 0.36,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 170.88,
+     "global_start": 170.88
+    },
+    {
+     "w": "my",
+     "start": 171.68,
+     "end": 172.3,
+     "score": 0.203,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 171.68,
+     "global_start": 171.68
+    },
+    {
+     "w": "spell",
+     "start": 173.18,
+     "end": 174.07,
+     "score": 0.391,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 173.18,
+     "global_start": 173.18
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "tag": "",
+   "text": "for the glory of the sorrowful souls",
+   "start": 174.07,
+   "end": 195.36,
+   "hand_start": 174.07,
+   "dev": 0.0,
+   "confidence": 0.242,
+   "source": "hand",
+   "agree": 0.857,
+   "check": true,
+   "max_gap": 10.76,
+   "global_start": 174.1,
+   "words": [
+    {
+     "w": "for",
+     "start": 174.1,
+     "end": 174.66,
+     "score": 0.51,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 174.1,
+     "global_start": 174.1
+    },
+    {
+     "w": "the",
+     "start": 174.86,
+     "end": 175.04,
+     "score": 0.103,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 174.86,
+     "global_start": 174.86
+    },
+    {
+     "w": "glory",
+     "start": 176.32,
+     "end": 177.24,
+     "score": 0.272,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 176.32,
+     "global_start": 176.32
+    },
+    {
+     "w": "of",
+     "start": 177.36,
+     "end": 177.76,
+     "score": 0.339,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 177.36,
+     "global_start": 177.36
+    },
+    {
+     "w": "the",
+     "start": 177.9,
+     "end": 178.06,
+     "score": 0.082,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 177.9,
+     "global_start": 177.9
+    },
+    {
+     "w": "sorrowful",
+     "start": 178.6,
+     "end": 181.6,
+     "score": 0.225,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 178.6,
+     "global_start": 178.6
+    },
+    {
+     "w": "souls",
+     "start": 192.36,
+     "end": 195.36,
+     "score": 0.16,
+     "agree": false,
+     "from": "context",
+     "context_start": 192.36,
+     "global_start": 192.36
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "tag": "",
+   "text": "I look upon to the eternal sky",
+   "start": 242.2,
+   "end": 244.6,
+   "hand_start": 242.2,
+   "dev": 0.0,
+   "confidence": 0.34,
+   "source": "hand",
+   "agree": 0.571,
+   "check": true,
+   "max_gap": 0.48,
+   "global_start": 203.04,
+   "words": [
+    {
+     "w": "I",
+     "start": 242.04,
+     "end": 242.08,
+     "score": 0.579,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 207.2,
+     "global_start": 203.04
+    },
+    {
+     "w": "look",
+     "start": 242.1,
+     "end": 242.5,
+     "score": 0.212,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 207.24,
+     "global_start": 207.24
+    },
+    {
+     "w": "upon",
+     "start": 242.56,
+     "end": 242.68,
+     "score": 0.067,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 242.34,
+     "global_start": 242.34
+    },
+    {
+     "w": "to",
+     "start": 242.68,
+     "end": 242.8,
+     "score": 0.287,
+     "agree": false,
+     "from": "context",
+     "context_start": 242.68,
+     "global_start": 242.68
+    },
+    {
+     "w": "the",
+     "start": 243.28,
+     "end": 243.42,
+     "score": 0.133,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 243.04,
+     "global_start": 243.04
+    },
+    {
+     "w": "eternal",
+     "start": 243.48,
+     "end": 243.96,
+     "score": 0.244,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 243.48,
+     "global_start": 243.48
+    },
+    {
+     "w": "sky",
+     "start": 244.06,
+     "end": 244.6,
+     "score": 0.857,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 244.06,
+     "global_start": 244.06
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "tag": "",
+   "text": "Yet I cannot see any sign",
+   "start": 245.2,
+   "end": 248.25,
+   "hand_start": 245.49,
+   "dev": -0.29,
+   "confidence": 0.621,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 245.2,
+   "words": [
+    {
+     "w": "Yet",
+     "start": 245.2,
+     "end": 245.44,
+     "score": 0.812,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 245.2,
+     "global_start": 245.2
+    },
+    {
+     "w": "I",
+     "start": 245.56,
+     "end": 245.6,
+     "score": 0.857,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 245.56,
+     "global_start": 245.56
+    },
+    {
+     "w": "cannot",
+     "start": 245.64,
+     "end": 246.06,
+     "score": 0.684,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 245.64,
+     "global_start": 245.64
+    },
+    {
+     "w": "see",
+     "start": 246.18,
+     "end": 246.46,
+     "score": 0.665,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 246.18,
+     "global_start": 246.18
+    },
+    {
+     "w": "any",
+     "start": 246.72,
+     "end": 246.88,
+     "score": 0.247,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 246.72,
+     "global_start": 246.72
+    },
+    {
+     "w": "sign",
+     "start": 246.96,
+     "end": 248.25,
+     "score": 0.46,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 246.96,
+     "global_start": 246.96
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "tag": "",
+   "text": "Eyes scattered instead of",
+   "start": 248.25,
+   "end": 250.1,
+   "hand_start": 248.25,
+   "dev": 0.0,
+   "confidence": 0.535,
+   "source": "hand",
+   "agree": 0.25,
+   "check": true,
+   "max_gap": 0.06,
+   "global_start": 247.54,
+   "words": [
+    {
+     "w": "Eyes",
+     "start": 248.36,
+     "end": 248.54,
+     "score": 0.078,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 247.54,
+     "global_start": 247.54
+    },
+    {
+     "w": "scattered",
+     "start": 248.6,
+     "end": 249.38,
+     "score": 0.502,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 248.6,
+     "global_start": 248.6
+    },
+    {
+     "w": "instead",
+     "start": 249.38,
+     "end": 249.82,
+     "score": 0.797,
+     "agree": false,
+     "from": "context",
+     "context_start": 249.38,
+     "global_start": 249.38
+    },
+    {
+     "w": "of",
+     "start": 249.88,
+     "end": 250.1,
+     "score": 0.764,
+     "agree": false,
+     "from": "context",
+     "context_start": 249.88,
+     "global_start": 249.88
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "tag": "",
+   "text": "the lonely stars",
+   "start": 252.08,
+   "end": 253.82,
+   "hand_start": 251.58,
+   "dev": 0.5,
+   "confidence": 0.563,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 251.4,
+   "words": [
+    {
+     "w": "the",
+     "start": 252.08,
+     "end": 252.2,
+     "score": 0.573,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 252.08,
+     "global_start": 251.4
+    },
+    {
+     "w": "lonely",
+     "start": 252.2,
+     "end": 252.9,
+     "score": 0.384,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 252.2,
+     "global_start": 252.2
+    },
+    {
+     "w": "stars",
+     "start": 253.02,
+     "end": 253.82,
+     "score": 0.732,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 253.02,
+     "global_start": 253.02
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "tag": "",
+   "text": "As I go forward through",
+   "start": 257.98,
+   "end": 261.37,
+   "hand_start": 258.38,
+   "dev": -0.4,
+   "confidence": 0.094,
+   "source": "aligned",
+   "agree": 0.8,
+   "check": false,
+   "max_gap": 0.18,
+   "global_start": 254.42,
+   "words": [
+    {
+     "w": "As",
+     "start": 257.98,
+     "end": 258.04,
+     "score": 0.101,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 254.42,
+     "global_start": 254.42
+    },
+    {
+     "w": "I",
+     "start": 258.14,
+     "end": 258.18,
+     "score": 0.085,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 258.14,
+     "global_start": 258.14
+    },
+    {
+     "w": "go",
+     "start": 258.18,
+     "end": 258.36,
+     "score": 0.034,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 258.18,
+     "global_start": 258.18
+    },
+    {
+     "w": "forward",
+     "start": 258.54,
+     "end": 261.1,
+     "score": 0.136,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 258.54,
+     "global_start": 258.54
+    },
+    {
+     "w": "through",
+     "start": 261.12,
+     "end": 261.37,
+     "score": 0.112,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 261.12,
+     "global_start": 258.96
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "tag": "",
+   "text": "they start to shine",
+   "start": 261.37,
+   "end": 263.66,
+   "hand_start": 261.37,
+   "dev": 0.0,
+   "confidence": 0.22,
+   "source": "hand",
+   "agree": 0.5,
+   "check": true,
+   "max_gap": 0.84,
+   "global_start": 260.92,
+   "words": [
+    {
+     "w": "they",
+     "start": 261.28,
+     "end": 261.52,
+     "score": 0.097,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 261.72,
+     "global_start": 260.92
+    },
+    {
+     "w": "start",
+     "start": 262.36,
+     "end": 263.38,
+     "score": 0.27,
+     "agree": false,
+     "from": "context",
+     "context_start": 262.36,
+     "global_start": 261.12
+    },
+    {
+     "w": "to",
+     "start": 263.38,
+     "end": 263.58,
+     "score": 0.229,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 263.46,
+     "global_start": 261.32
+    },
+    {
+     "w": "shine",
+     "start": 263.66,
+     "end": 263.66,
+     "score": 0.283,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 263.66,
+     "global_start": 261.68
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "tag": "",
+   "text": "Philosophies gathered I",
+   "start": 263.24,
+   "end": 265.4,
+   "hand_start": 263.66,
+   "dev": -0.42,
+   "confidence": 0.454,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.28,
+   "global_start": 263.38,
+   "words": [
+    {
+     "w": "Philosophies",
+     "start": 263.24,
+     "end": 264.2,
+     "score": 0.323,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 263.38,
+     "global_start": 263.38
+    },
+    {
+     "w": "gathered",
+     "start": 264.28,
+     "end": 265.08,
+     "score": 0.235,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 264.28,
+     "global_start": 264.28
+    },
+    {
+     "w": "I",
+     "start": 265.36,
+     "end": 265.4,
+     "score": 0.803,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 265.36,
+     "global_start": 265.36
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "tag": "",
+   "text": "as centuries past",
+   "start": 265.64,
+   "end": 267.14,
+   "hand_start": 265.82,
+   "dev": -0.18,
+   "confidence": 0.461,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 265.64,
+   "words": [
+    {
+     "w": "as",
+     "start": 265.64,
+     "end": 265.74,
+     "score": 0.324,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 265.64,
+     "global_start": 265.64
+    },
+    {
+     "w": "centuries",
+     "start": 265.76,
+     "end": 266.46,
+     "score": 0.361,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 265.76,
+     "global_start": 265.76
+    },
+    {
+     "w": "past",
+     "start": 266.56,
+     "end": 267.14,
+     "score": 0.699,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 266.56,
+     "global_start": 266.56
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "tag": "",
+   "text": "and still do I",
+   "start": 269.65,
+   "end": 270.6,
+   "hand_start": 269.65,
+   "dev": 0.0,
+   "confidence": 0.095,
+   "source": "hand",
+   "agree": 0.5,
+   "check": true,
+   "max_gap": 0.44,
+   "global_start": 269.56,
+   "words": [
+    {
+     "w": "and",
+     "start": 269.56,
+     "end": 269.7,
+     "score": 0.098,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 269.56,
+     "global_start": 269.56
+    },
+    {
+     "w": "still",
+     "start": 269.74,
+     "end": 269.98,
+     "score": 0.22,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 269.74,
+     "global_start": 269.74
+    },
+    {
+     "w": "do",
+     "start": 269.98,
+     "end": 270.12,
+     "score": 0.025,
+     "agree": false,
+     "from": "context",
+     "context_start": 269.98,
+     "global_start": 269.98
+    },
+    {
+     "w": "I",
+     "start": 270.56,
+     "end": 270.6,
+     "score": 0.038,
+     "agree": false,
+     "from": "context",
+     "context_start": 270.56,
+     "global_start": 270.56
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "tag": "",
+   "text": "Even so would I not satisfy ?",
+   "start": 275.88,
+   "end": 281.28,
+   "hand_start": 276.14,
+   "dev": -0.26,
+   "confidence": 0.467,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.62,
+   "global_start": 275.88,
+   "words": [
+    {
+     "w": "Even",
+     "start": 275.88,
+     "end": 276.34,
+     "score": 0.516,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 275.88,
+     "global_start": 275.88
+    },
+    {
+     "w": "so",
+     "start": 276.68,
+     "end": 276.84,
+     "score": 0.627,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 276.68,
+     "global_start": 276.68
+    },
+    {
+     "w": "would",
+     "start": 277.46,
+     "end": 278.32,
+     "score": 0.123,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 277.46,
+     "global_start": 277.46
+    },
+    {
+     "w": "I",
+     "start": 278.6,
+     "end": 278.64,
+     "score": 0.507,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 278.6,
+     "global_start": 278.6
+    },
+    {
+     "w": "not",
+     "start": 279.12,
+     "end": 279.74,
+     "score": 0.284,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 279.12,
+     "global_start": 279.12
+    },
+    {
+     "w": "satisfy ?",
+     "start": 279.92,
+     "end": 281.28,
+     "score": 0.748,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 279.92,
+     "global_start": 279.92
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "tag": "",
+   "text": "Since I left my body in the soil",
+   "start": 281.78,
+   "end": 288.38,
+   "hand_start": 281.78,
+   "dev": 0.0,
+   "confidence": 0.481,
+   "source": "hand",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 281.54,
+   "words": [
+    {
+     "w": "Since",
+     "start": 282.38,
+     "end": 282.78,
+     "score": 0.915,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 282.38,
+     "global_start": 281.54
+    },
+    {
+     "w": "I",
+     "start": 282.78,
+     "end": 282.82,
+     "score": 0.769,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 282.78,
+     "global_start": 282.78
+    },
+    {
+     "w": "left",
+     "start": 283.02,
+     "end": 283.62,
+     "score": 0.492,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 283.02,
+     "global_start": 283.02
+    },
+    {
+     "w": "my",
+     "start": 283.74,
+     "end": 284.3,
+     "score": 0.027,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 283.74,
+     "global_start": 283.74
+    },
+    {
+     "w": "body",
+     "start": 284.56,
+     "end": 284.94,
+     "score": 0.909,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 284.56,
+     "global_start": 284.56
+    },
+    {
+     "w": "in",
+     "start": 285.06,
+     "end": 285.12,
+     "score": 0.032,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 285.06,
+     "global_start": 285.06
+    },
+    {
+     "w": "the",
+     "start": 285.18,
+     "end": 285.3,
+     "score": 0.294,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 285.18,
+     "global_start": 285.18
+    },
+    {
+     "w": "soil",
+     "start": 285.38,
+     "end": 288.38,
+     "score": 0.413,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 285.38,
+     "global_start": 285.38
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "tag": "",
+   "text": "Rising",
+   "start": 312.14,
+   "end": 312.84,
+   "hand_start": 312.02,
+   "dev": 0.12,
+   "confidence": 0.692,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.0,
+   "global_start": 312.14,
+   "words": [
+    {
+     "w": "Rising",
+     "start": 312.14,
+     "end": 312.84,
+     "score": 0.692,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 312.14,
+     "global_start": 312.14
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "tag": "",
+   "text": "of 'a soul'",
+   "start": 313.48,
+   "end": 316.9,
+   "hand_start": 313.44,
+   "dev": 0.04,
+   "confidence": 0.337,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.14,
+   "global_start": 313.48,
+   "words": [
+    {
+     "w": "of",
+     "start": 313.48,
+     "end": 313.66,
+     "score": 0.37,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 313.48,
+     "global_start": 313.48
+    },
+    {
+     "w": "'a",
+     "start": 313.72,
+     "end": 313.76,
+     "score": 0.356,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 313.72,
+     "global_start": 313.72
+    },
+    {
+     "w": "soul'",
+     "start": 313.9,
+     "end": 316.9,
+     "score": 0.286,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 313.9,
+     "global_start": 313.9
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "tag": "",
+   "text": "To reach",
+   "start": 317.24,
+   "end": 318.06,
+   "hand_start": 317.44,
+   "dev": -0.2,
+   "confidence": 0.201,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 317.24,
+   "words": [
+    {
+     "w": "To",
+     "start": 317.24,
+     "end": 317.38,
+     "score": 0.131,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 317.24,
+     "global_start": 317.24
+    },
+    {
+     "w": "reach",
+     "start": 317.48,
+     "end": 318.06,
+     "score": 0.271,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 317.48,
+     "global_start": 317.48
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "tag": "",
+   "text": "the eternal suffering",
+   "start": 319.02,
+   "end": 321.78,
+   "hand_start": 319.01,
+   "dev": 0.01,
+   "confidence": 0.262,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 1.02,
+   "global_start": 319.02,
+   "words": [
+    {
+     "w": "the",
+     "start": 319.02,
+     "end": 319.14,
+     "score": 0.071,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 319.02,
+     "global_start": 319.02
+    },
+    {
+     "w": "eternal",
+     "start": 319.18,
+     "end": 320.0,
+     "score": 0.209,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 319.18,
+     "global_start": 319.18
+    },
+    {
+     "w": "suffering",
+     "start": 321.02,
+     "end": 321.78,
+     "score": 0.505,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 321.02,
+     "global_start": 321.02
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "tag": "",
+   "text": "Ascending of my soul",
+   "start": 326.22,
+   "end": 331.26,
+   "hand_start": 326.34,
+   "dev": -0.12,
+   "confidence": 0.705,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 326.22,
+   "words": [
+    {
+     "w": "Ascending",
+     "start": 326.22,
+     "end": 327.16,
+     "score": 0.548,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 326.22,
+     "global_start": 326.22
+    },
+    {
+     "w": "of",
+     "start": 327.42,
+     "end": 327.62,
+     "score": 0.955,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 327.42,
+     "global_start": 327.42
+    },
+    {
+     "w": "my",
+     "start": 327.74,
+     "end": 328.06,
+     "score": 0.91,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 327.74,
+     "global_start": 327.74
+    },
+    {
+     "w": "soul",
+     "start": 328.26,
+     "end": 331.26,
+     "score": 0.407,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 328.26,
+     "global_start": 328.26
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "tag": "",
+   "text": "To observe",
+   "start": 331.52,
+   "end": 333.5,
+   "hand_start": 331.67,
+   "dev": -0.15,
+   "confidence": 0.443,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.04,
+   "global_start": 331.52,
+   "words": [
+    {
+     "w": "To",
+     "start": 331.52,
+     "end": 331.72,
+     "score": 0.49,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 331.52,
+     "global_start": 331.52
+    },
+    {
+     "w": "observe",
+     "start": 331.76,
+     "end": 333.5,
+     "score": 0.396,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 331.76,
+     "global_start": 331.76
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "tag": "",
+   "text": "the chaos",
+   "start": 333.38,
+   "end": 334.51,
+   "hand_start": 333.5,
+   "dev": -0.12,
+   "confidence": 0.422,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 333.38,
+   "words": [
+    {
+     "w": "the",
+     "start": 333.38,
+     "end": 333.48,
+     "score": 0.342,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 333.38,
+     "global_start": 333.38
+    },
+    {
+     "w": "chaos",
+     "start": 333.58,
+     "end": 334.51,
+     "score": 0.503,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 333.58,
+     "global_start": 333.58
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "tag": "",
+   "text": "beyond the known ones",
+   "start": 334.3,
+   "end": 336.26,
+   "hand_start": 334.51,
+   "dev": -0.21,
+   "confidence": 0.585,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.22,
+   "global_start": 334.3,
+   "words": [
+    {
+     "w": "beyond",
+     "start": 334.3,
+     "end": 334.9,
+     "score": 0.852,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 334.3,
+     "global_start": 334.3
+    },
+    {
+     "w": "the",
+     "start": 335.12,
+     "end": 335.24,
+     "score": 0.333,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 335.12,
+     "global_start": 335.12
+    },
+    {
+     "w": "known",
+     "start": 335.28,
+     "end": 335.64,
+     "score": 0.605,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 335.28,
+     "global_start": 335.28
+    },
+    {
+     "w": "ones",
+     "start": 335.86,
+     "end": 336.26,
+     "score": 0.549,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 335.86,
+     "global_start": 335.86
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2746 @@
+{
+ "title": "Bitter Gates of Grief",
+ "audio": "06 Bitter Gates of Grief.flac",
+ "source_lrc": "06 Bitter Gates of Grief.lrc",
+ "method": "htdemucs vocal stem -> torchaudio MMS_FA forced alignment, each line inside its hand-stamped window, checked by a pass with each line's neighbours in a wider window",
+ "generated": "2026-11-20",
+ "units": "seconds",
+ "notes": "start/end: aligned onset/offset (line start falls back to hand_start when its words do not agree between the two passes). hand_start: the hand-stamped LRC time. dev = start - hand_start. score/confidence: mean CTC posterior (0..1); sung vowels score low even when placed right. agree: the anchored and the context pass put the word start within 0.35 s; rating comes from the share of agreeing words.",
+ "confidence": 0.347,
+ "rating": "medium",
+ "summary": {
+  "lines": 39,
+  "words": 205,
+  "mean_word_score": 0.341,
+  "word_agreement": 0.839,
+  "line_agreement": 0.846,
+  "line_median_offset": 0.27,
+  "check_lines": [
+   1,
+   9,
+   13,
+   14,
+   19,
+   30,
+   31,
+   32
+  ],
+  "ok_words": 0.844,
+  "confidence": "medium"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "tag": "",
+   "text": "Restrained am I",
+   "start": 56.21,
+   "end": 58.1,
+   "hand_start": 56.21,
+   "dev": 0.0,
+   "confidence": 0.166,
+   "source": "hand",
+   "agree": 0.333,
+   "check": true,
+   "max_gap": 0.8,
+   "global_start": 6.28,
+   "words": [
+    {
+     "w": "Restrained",
+     "start": 56.14,
+     "end": 57.08,
+     "score": 0.112,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 56.14,
+     "global_start": 6.28
+    },
+    {
+     "w": "am",
+     "start": 57.08,
+     "end": 57.26,
+     "score": 0.34,
+     "agree": false,
+     "from": "context",
+     "context_start": 57.08,
+     "global_start": 57.08
+    },
+    {
+     "w": "I",
+     "start": 58.06,
+     "end": 58.1,
+     "score": 0.047,
+     "agree": false,
+     "from": "context",
+     "context_start": 58.06,
+     "global_start": 58.06
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "tag": "",
+   "text": "By a pair of ether chains",
+   "start": 59.1,
+   "end": 62.22,
+   "hand_start": 59.19,
+   "dev": -0.09,
+   "confidence": 0.358,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.44,
+   "global_start": 59.1,
+   "words": [
+    {
+     "w": "By",
+     "start": 59.1,
+     "end": 59.34,
+     "score": 0.372,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 59.1,
+     "global_start": 59.1
+    },
+    {
+     "w": "a",
+     "start": 59.4,
+     "end": 59.44,
+     "score": 0.628,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 59.4,
+     "global_start": 59.4
+    },
+    {
+     "w": "pair",
+     "start": 59.56,
+     "end": 59.86,
+     "score": 0.138,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 59.56,
+     "global_start": 59.56
+    },
+    {
+     "w": "of",
+     "start": 60.3,
+     "end": 60.48,
+     "score": 0.493,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 60.3,
+     "global_start": 60.3
+    },
+    {
+     "w": "ether",
+     "start": 60.56,
+     "end": 60.94,
+     "score": 0.3,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 60.56,
+     "global_start": 60.56
+    },
+    {
+     "w": "chains",
+     "start": 61.06,
+     "end": 62.22,
+     "score": 0.217,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 61.06,
+     "global_start": 61.06
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "tag": "",
+   "text": "Restless I abide",
+   "start": 62.98,
+   "end": 66.32,
+   "hand_start": 63.09,
+   "dev": -0.11,
+   "confidence": 0.432,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.2,
+   "global_start": 62.98,
+   "words": [
+    {
+     "w": "Restless",
+     "start": 62.98,
+     "end": 63.86,
+     "score": 0.304,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 62.98,
+     "global_start": 62.98
+    },
+    {
+     "w": "I",
+     "start": 64.06,
+     "end": 64.1,
+     "score": 0.426,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 64.06,
+     "global_start": 64.06
+    },
+    {
+     "w": "abide",
+     "start": 64.16,
+     "end": 66.32,
+     "score": 0.565,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 64.16,
+     "global_start": 64.16
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "tag": "",
+   "text": "In the realm where once I reigned",
+   "start": 66.06,
+   "end": 69.8,
+   "hand_start": 66.4,
+   "dev": -0.34,
+   "confidence": 0.272,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.14,
+   "global_start": 66.06,
+   "words": [
+    {
+     "w": "In",
+     "start": 66.06,
+     "end": 66.18,
+     "score": 0.126,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 66.06,
+     "global_start": 66.06
+    },
+    {
+     "w": "the",
+     "start": 66.2,
+     "end": 66.32,
+     "score": 0.229,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 66.2,
+     "global_start": 66.2
+    },
+    {
+     "w": "realm",
+     "start": 66.4,
+     "end": 66.76,
+     "score": 0.17,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 66.4,
+     "global_start": 66.4
+    },
+    {
+     "w": "where",
+     "start": 66.88,
+     "end": 67.26,
+     "score": 0.129,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 66.88,
+     "global_start": 66.88
+    },
+    {
+     "w": "once",
+     "start": 67.4,
+     "end": 67.9,
+     "score": 0.383,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 67.4,
+     "global_start": 67.4
+    },
+    {
+     "w": "I",
+     "start": 68.02,
+     "end": 68.06,
+     "score": 0.621,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 68.02,
+     "global_start": 68.02
+    },
+    {
+     "w": "reigned",
+     "start": 68.18,
+     "end": 69.8,
+     "score": 0.247,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 68.18,
+     "global_start": 68.18
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "tag": "",
+   "text": "I walk into a dream land",
+   "start": 70.32,
+   "end": 73.11,
+   "hand_start": 69.92,
+   "dev": 0.4,
+   "confidence": 0.3,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.14,
+   "global_start": 70.32,
+   "words": [
+    {
+     "w": "I",
+     "start": 70.32,
+     "end": 70.36,
+     "score": 0.811,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 70.32,
+     "global_start": 70.32
+    },
+    {
+     "w": "walk",
+     "start": 70.5,
+     "end": 70.92,
+     "score": 0.093,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 70.5,
+     "global_start": 70.5
+    },
+    {
+     "w": "into",
+     "start": 70.96,
+     "end": 71.22,
+     "score": 0.184,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 70.96,
+     "global_start": 70.96
+    },
+    {
+     "w": "a",
+     "start": 71.32,
+     "end": 71.36,
+     "score": 0.021,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 71.32,
+     "global_start": 71.32
+    },
+    {
+     "w": "dream",
+     "start": 71.46,
+     "end": 71.88,
+     "score": 0.302,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 71.46,
+     "global_start": 71.46
+    },
+    {
+     "w": "land",
+     "start": 71.94,
+     "end": 73.11,
+     "score": 0.389,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 71.94,
+     "global_start": 71.94
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "tag": "",
+   "text": "Unto which no god has prevailed",
+   "start": 72.88,
+   "end": 76.38,
+   "hand_start": 73.11,
+   "dev": -0.23,
+   "confidence": 0.595,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.14,
+   "global_start": 72.88,
+   "words": [
+    {
+     "w": "Unto",
+     "start": 72.88,
+     "end": 73.16,
+     "score": 0.264,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 72.88,
+     "global_start": 72.88
+    },
+    {
+     "w": "which",
+     "start": 73.26,
+     "end": 73.62,
+     "score": 0.757,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 73.26,
+     "global_start": 73.26
+    },
+    {
+     "w": "no",
+     "start": 73.68,
+     "end": 73.8,
+     "score": 0.762,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 73.68,
+     "global_start": 73.68
+    },
+    {
+     "w": "god",
+     "start": 73.94,
+     "end": 74.28,
+     "score": 0.931,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 73.94,
+     "global_start": 73.94
+    },
+    {
+     "w": "has",
+     "start": 74.32,
+     "end": 74.64,
+     "score": 0.365,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 74.32,
+     "global_start": 74.32
+    },
+    {
+     "w": "prevailed",
+     "start": 74.7,
+     "end": 76.38,
+     "score": 0.492,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 74.7,
+     "global_start": 74.7
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "tag": "",
+   "text": "In the wildest dreams of my heresy",
+   "start": 76.14,
+   "end": 79.43,
+   "hand_start": 76.38,
+   "dev": -0.24,
+   "confidence": 0.417,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 76.14,
+   "words": [
+    {
+     "w": "In",
+     "start": 76.14,
+     "end": 76.2,
+     "score": 0.135,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 76.14,
+     "global_start": 76.14
+    },
+    {
+     "w": "the",
+     "start": 76.26,
+     "end": 76.36,
+     "score": 0.213,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 76.26,
+     "global_start": 76.26
+    },
+    {
+     "w": "wildest",
+     "start": 76.48,
+     "end": 77.12,
+     "score": 0.566,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 76.48,
+     "global_start": 76.48
+    },
+    {
+     "w": "dreams",
+     "start": 77.12,
+     "end": 77.52,
+     "score": 0.238,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 77.12,
+     "global_start": 77.12
+    },
+    {
+     "w": "of",
+     "start": 77.58,
+     "end": 77.76,
+     "score": 0.767,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 77.58,
+     "global_start": 77.58
+    },
+    {
+     "w": "my",
+     "start": 77.84,
+     "end": 78.06,
+     "score": 0.437,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 77.84,
+     "global_start": 77.84
+    },
+    {
+     "w": "heresy",
+     "start": 78.12,
+     "end": 79.43,
+     "score": 0.565,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 78.12,
+     "global_start": 78.12
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "tag": "",
+   "text": "The fantasy is unchained",
+   "start": 79.04,
+   "end": 83.62,
+   "hand_start": 79.43,
+   "dev": -0.39,
+   "confidence": 0.414,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.14,
+   "global_start": 79.04,
+   "words": [
+    {
+     "w": "The",
+     "start": 79.04,
+     "end": 79.58,
+     "score": 0.033,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 79.04,
+     "global_start": 79.04
+    },
+    {
+     "w": "fantasy",
+     "start": 79.64,
+     "end": 80.46,
+     "score": 0.421,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 79.64,
+     "global_start": 79.64
+    },
+    {
+     "w": "is",
+     "start": 80.6,
+     "end": 80.74,
+     "score": 0.83,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 80.6,
+     "global_start": 80.6
+    },
+    {
+     "w": "unchained",
+     "start": 80.8,
+     "end": 83.62,
+     "score": 0.372,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 80.8,
+     "global_start": 80.8
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "tag": "",
+   "text": "A realm,",
+   "start": 83.63,
+   "end": 85.04,
+   "hand_start": 83.63,
+   "dev": 0.0,
+   "confidence": 0.257,
+   "source": "hand",
+   "agree": 0.0,
+   "check": true,
+   "max_gap": 0.14,
+   "global_start": 83.4,
+   "words": [
+    {
+     "w": "A",
+     "start": 83.4,
+     "end": 83.44,
+     "score": 0.301,
+     "agree": false,
+     "from": "context",
+     "context_start": 83.4,
+     "global_start": 83.4
+    },
+    {
+     "w": "realm,",
+     "start": 83.58,
+     "end": 85.04,
+     "score": 0.213,
+     "agree": false,
+     "from": "context",
+     "context_start": 83.58,
+     "global_start": 83.58
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "tag": "",
+   "text": "forgotten by all the mortal minds",
+   "start": 85.28,
+   "end": 89.82,
+   "hand_start": 85.28,
+   "dev": 0.0,
+   "confidence": 0.269,
+   "source": "hand",
+   "agree": 0.833,
+   "check": false,
+   "max_gap": 0.18,
+   "global_start": 85.04,
+   "words": [
+    {
+     "w": "forgotten",
+     "start": 86.22,
+     "end": 86.62,
+     "score": 0.33,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 86.22,
+     "global_start": 85.04
+    },
+    {
+     "w": "by",
+     "start": 86.62,
+     "end": 86.94,
+     "score": 0.348,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 86.62,
+     "global_start": 86.62
+    },
+    {
+     "w": "all",
+     "start": 87.12,
+     "end": 87.4,
+     "score": 0.172,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 87.12,
+     "global_start": 87.12
+    },
+    {
+     "w": "the",
+     "start": 87.44,
+     "end": 87.56,
+     "score": 0.25,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 87.44,
+     "global_start": 87.44
+    },
+    {
+     "w": "mortal",
+     "start": 87.6,
+     "end": 88.28,
+     "score": 0.275,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 87.6,
+     "global_start": 87.6
+    },
+    {
+     "w": "minds",
+     "start": 88.28,
+     "end": 89.82,
+     "score": 0.239,
+     "agree": false,
+     "from": "context",
+     "context_start": 88.28,
+     "global_start": 88.28
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "tag": "",
+   "text": "Where the ancient stars adorned the skies",
+   "start": 89.92,
+   "end": 93.02,
+   "hand_start": 90.19,
+   "dev": -0.27,
+   "confidence": 0.279,
+   "source": "aligned",
+   "agree": 0.714,
+   "check": false,
+   "max_gap": 0.18,
+   "global_start": 89.92,
+   "words": [
+    {
+     "w": "Where",
+     "start": 89.92,
+     "end": 90.1,
+     "score": 0.231,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 89.92,
+     "global_start": 89.92
+    },
+    {
+     "w": "the",
+     "start": 90.1,
+     "end": 90.22,
+     "score": 0.063,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.1,
+     "global_start": 90.1
+    },
+    {
+     "w": "ancient",
+     "start": 90.4,
+     "end": 90.84,
+     "score": 0.232,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.4,
+     "global_start": 90.4
+    },
+    {
+     "w": "stars",
+     "start": 90.88,
+     "end": 91.64,
+     "score": 0.523,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.88,
+     "global_start": 90.88
+    },
+    {
+     "w": "adorned",
+     "start": 91.68,
+     "end": 92.06,
+     "score": 0.281,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 91.68,
+     "global_start": 91.68
+    },
+    {
+     "w": "the",
+     "start": 92.06,
+     "end": 92.18,
+     "score": 0.253,
+     "agree": false,
+     "from": "context",
+     "context_start": 92.06,
+     "global_start": 92.06
+    },
+    {
+     "w": "skies",
+     "start": 92.3,
+     "end": 93.02,
+     "score": 0.371,
+     "agree": false,
+     "from": "context",
+     "context_start": 92.3,
+     "global_start": 92.3
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "tag": "",
+   "text": "Rekindling the ebony flames",
+   "start": 93.2,
+   "end": 97.76,
+   "hand_start": 93.47,
+   "dev": -0.27,
+   "confidence": 0.444,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.16,
+   "global_start": 93.2,
+   "words": [
+    {
+     "w": "Rekindling",
+     "start": 93.2,
+     "end": 93.98,
+     "score": 0.477,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 93.2,
+     "global_start": 93.2
+    },
+    {
+     "w": "the",
+     "start": 94.0,
+     "end": 94.14,
+     "score": 0.09,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 94.0,
+     "global_start": 94.0
+    },
+    {
+     "w": "ebony",
+     "start": 94.3,
+     "end": 94.7,
+     "score": 0.548,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 94.3,
+     "global_start": 94.3
+    },
+    {
+     "w": "flames",
+     "start": 94.76,
+     "end": 97.76,
+     "score": 0.662,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 94.76,
+     "global_start": 94.76
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "tag": "",
+   "text": "As the night crawls in,",
+   "start": 164.21,
+   "end": 165.92,
+   "hand_start": 164.21,
+   "dev": 0.0,
+   "confidence": 0.261,
+   "source": "hand",
+   "agree": 0.0,
+   "check": true,
+   "max_gap": 0.08,
+   "global_start": 100.82,
+   "words": [
+    {
+     "w": "As",
+     "start": 164.2,
+     "end": 164.4,
+     "score": 0.519,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 109.5,
+     "global_start": 100.82
+    },
+    {
+     "w": "the",
+     "start": 164.4,
+     "end": 164.5,
+     "score": 0.029,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 109.9,
+     "global_start": 109.9
+    },
+    {
+     "w": "night",
+     "start": 164.54,
+     "end": 164.86,
+     "score": 0.3,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 111.36,
+     "global_start": 111.36
+    },
+    {
+     "w": "crawls",
+     "start": 164.9,
+     "end": 165.26,
+     "score": 0.281,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 119.24,
+     "global_start": 119.24
+    },
+    {
+     "w": "in,",
+     "start": 165.34,
+     "end": 165.92,
+     "score": 0.174,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 122.3,
+     "global_start": 122.3
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "tag": "",
+   "text": "sets loose the beasts within",
+   "start": 166.07,
+   "end": 167.5,
+   "hand_start": 166.07,
+   "dev": 0.0,
+   "confidence": 0.168,
+   "source": "hand",
+   "agree": 0.4,
+   "check": true,
+   "max_gap": 0.08,
+   "global_start": 123.18,
+   "words": [
+    {
+     "w": "sets",
+     "start": 165.88,
+     "end": 166.14,
+     "score": 0.14,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 165.88,
+     "global_start": 123.18
+    },
+    {
+     "w": "loose",
+     "start": 166.2,
+     "end": 166.4,
+     "score": 0.22,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 166.2,
+     "global_start": 149.5
+    },
+    {
+     "w": "the",
+     "start": 166.4,
+     "end": 166.52,
+     "score": 0.163,
+     "agree": false,
+     "from": "context",
+     "context_start": 166.4,
+     "global_start": 152.36
+    },
+    {
+     "w": "beasts",
+     "start": 166.54,
+     "end": 166.84,
+     "score": 0.173,
+     "agree": false,
+     "from": "context",
+     "context_start": 166.54,
+     "global_start": 155.68
+    },
+    {
+     "w": "within",
+     "start": 166.92,
+     "end": 167.5,
+     "score": 0.144,
+     "agree": false,
+     "from": "context",
+     "context_start": 166.92,
+     "global_start": 166.54
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "tag": "",
+   "text": "Clad in a silken cape,",
+   "start": 168.18,
+   "end": 170.18,
+   "hand_start": 168.21,
+   "dev": -0.03,
+   "confidence": 0.451,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 168.18,
+   "words": [
+    {
+     "w": "Clad",
+     "start": 168.18,
+     "end": 168.52,
+     "score": 0.379,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 168.18,
+     "global_start": 168.18
+    },
+    {
+     "w": "in",
+     "start": 168.56,
+     "end": 168.66,
+     "score": 0.567,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 168.56,
+     "global_start": 168.56
+    },
+    {
+     "w": "a",
+     "start": 168.68,
+     "end": 168.72,
+     "score": 0.61,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 168.68,
+     "global_start": 168.68
+    },
+    {
+     "w": "silken",
+     "start": 168.78,
+     "end": 169.18,
+     "score": 0.37,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 168.78,
+     "global_start": 168.78
+    },
+    {
+     "w": "cape,",
+     "start": 169.28,
+     "end": 170.18,
+     "score": 0.331,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 169.28,
+     "global_start": 169.28
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "tag": "",
+   "text": "she claims all the landscape",
+   "start": 169.98,
+   "end": 172.28,
+   "hand_start": 170.18,
+   "dev": -0.2,
+   "confidence": 0.207,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.16,
+   "global_start": 170.04,
+   "words": [
+    {
+     "w": "she",
+     "start": 169.98,
+     "end": 170.06,
+     "score": 0.247,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 170.04,
+     "global_start": 170.04
+    },
+    {
+     "w": "claims",
+     "start": 170.22,
+     "end": 170.6,
+     "score": 0.271,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 170.22,
+     "global_start": 170.22
+    },
+    {
+     "w": "all",
+     "start": 170.66,
+     "end": 170.74,
+     "score": 0.055,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 170.66,
+     "global_start": 170.66
+    },
+    {
+     "w": "the",
+     "start": 170.74,
+     "end": 170.82,
+     "score": 0.027,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 170.74,
+     "global_start": 170.74
+    },
+    {
+     "w": "landscape",
+     "start": 170.82,
+     "end": 172.28,
+     "score": 0.437,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 170.82,
+     "global_start": 170.82
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "tag": "",
+   "text": "All apparitions stand by,",
+   "start": 172.42,
+   "end": 174.0,
+   "hand_start": 172.28,
+   "dev": 0.14,
+   "confidence": 0.496,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.04,
+   "global_start": 172.42,
+   "words": [
+    {
+     "w": "All",
+     "start": 172.42,
+     "end": 172.62,
+     "score": 0.505,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 172.42,
+     "global_start": 172.42
+    },
+    {
+     "w": "apparitions",
+     "start": 172.64,
+     "end": 173.14,
+     "score": 0.355,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 172.64,
+     "global_start": 172.64
+    },
+    {
+     "w": "stand",
+     "start": 173.16,
+     "end": 173.4,
+     "score": 0.407,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 173.16,
+     "global_start": 173.16
+    },
+    {
+     "w": "by,",
+     "start": 173.44,
+     "end": 174.0,
+     "score": 0.718,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 173.44,
+     "global_start": 173.44
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "tag": "",
+   "text": "in her embrace they all thrive",
+   "start": 173.96,
+   "end": 176.44,
+   "hand_start": 174.27,
+   "dev": -0.31,
+   "confidence": 0.254,
+   "source": "aligned",
+   "agree": 0.833,
+   "check": false,
+   "max_gap": 0.06,
+   "global_start": 174.3,
+   "words": [
+    {
+     "w": "in",
+     "start": 173.96,
+     "end": 174.34,
+     "score": 0.209,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 174.3,
+     "global_start": 174.3
+    },
+    {
+     "w": "her",
+     "start": 174.34,
+     "end": 174.52,
+     "score": 0.321,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 174.34,
+     "global_start": 174.34
+    },
+    {
+     "w": "embrace",
+     "start": 174.58,
+     "end": 174.98,
+     "score": 0.325,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 174.58,
+     "global_start": 174.58
+    },
+    {
+     "w": "they",
+     "start": 174.98,
+     "end": 175.18,
+     "score": 0.097,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 174.98,
+     "global_start": 174.98
+    },
+    {
+     "w": "all",
+     "start": 175.24,
+     "end": 175.42,
+     "score": 0.396,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 175.24,
+     "global_start": 175.24
+    },
+    {
+     "w": "thrive",
+     "start": 175.42,
+     "end": 176.44,
+     "score": 0.177,
+     "agree": false,
+     "from": "context",
+     "context_start": 175.42,
+     "global_start": 175.42
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "tag": "",
+   "text": "In the vaguest corners",
+   "start": 193.9,
+   "end": 195.22,
+   "hand_start": 193.9,
+   "dev": 0.0,
+   "confidence": 0.253,
+   "source": "hand",
+   "agree": 0.5,
+   "check": true,
+   "max_gap": 0.0,
+   "global_start": 176.54,
+   "words": [
+    {
+     "w": "In",
+     "start": 193.4,
+     "end": 193.44,
+     "score": 0.01,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 176.54,
+     "global_start": 176.54
+    },
+    {
+     "w": "the",
+     "start": 193.44,
+     "end": 193.56,
+     "score": 0.272,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 193.44,
+     "global_start": 193.44
+    },
+    {
+     "w": "vaguest",
+     "start": 193.56,
+     "end": 194.42,
+     "score": 0.523,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 193.56,
+     "global_start": 193.56
+    },
+    {
+     "w": "corners",
+     "start": 194.42,
+     "end": 195.22,
+     "score": 0.208,
+     "agree": false,
+     "from": "context",
+     "context_start": 194.42,
+     "global_start": 194.42
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "tag": "",
+   "text": "of the mortal minds they lived",
+   "start": 195.68,
+   "end": 198.6,
+   "hand_start": 196.09,
+   "dev": -0.41,
+   "confidence": 0.162,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.16,
+   "global_start": 195.34,
+   "words": [
+    {
+     "w": "of",
+     "start": 195.68,
+     "end": 195.74,
+     "score": 0.007,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 195.34,
+     "global_start": 195.34
+    },
+    {
+     "w": "the",
+     "start": 195.74,
+     "end": 195.86,
+     "score": 0.096,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 195.58,
+     "global_start": 195.58
+    },
+    {
+     "w": "mortal",
+     "start": 195.96,
+     "end": 196.64,
+     "score": 0.308,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 195.96,
+     "global_start": 195.96
+    },
+    {
+     "w": "minds",
+     "start": 196.76,
+     "end": 197.16,
+     "score": 0.242,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 196.76,
+     "global_start": 196.76
+    },
+    {
+     "w": "they",
+     "start": 197.16,
+     "end": 197.36,
+     "score": 0.104,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 197.16,
+     "global_start": 197.16
+    },
+    {
+     "w": "lived",
+     "start": 197.52,
+     "end": 198.6,
+     "score": 0.215,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 197.52,
+     "global_start": 197.52
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "tag": "",
+   "text": "Bestowing powers on those",
+   "start": 199.48,
+   "end": 201.93,
+   "hand_start": 199.14,
+   "dev": 0.34,
+   "confidence": 0.472,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 199.48,
+   "words": [
+    {
+     "w": "Bestowing",
+     "start": 199.48,
+     "end": 200.52,
+     "score": 0.141,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 199.48,
+     "global_start": 199.48
+    },
+    {
+     "w": "powers",
+     "start": 200.6,
+     "end": 201.34,
+     "score": 0.681,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 200.6,
+     "global_start": 200.6
+    },
+    {
+     "w": "on",
+     "start": 201.44,
+     "end": 201.58,
+     "score": 0.424,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 201.44,
+     "global_start": 201.44
+    },
+    {
+     "w": "those",
+     "start": 201.6,
+     "end": 201.93,
+     "score": 0.641,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 201.6,
+     "global_start": 201.6
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "tag": "",
+   "text": "whom in themselves believed",
+   "start": 202.28,
+   "end": 204.62,
+   "hand_start": 201.93,
+   "dev": 0.35,
+   "confidence": 0.39,
+   "source": "aligned",
+   "agree": 0.75,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 202.28,
+   "words": [
+    {
+     "w": "whom",
+     "start": 202.28,
+     "end": 202.5,
+     "score": 0.422,
+     "agree": false,
+     "from": "context",
+     "context_start": 202.28,
+     "global_start": 202.28
+    },
+    {
+     "w": "in",
+     "start": 202.54,
+     "end": 202.76,
+     "score": 0.471,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 202.54,
+     "global_start": 202.54
+    },
+    {
+     "w": "themselves",
+     "start": 202.86,
+     "end": 203.5,
+     "score": 0.299,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 202.86,
+     "global_start": 202.86
+    },
+    {
+     "w": "believed",
+     "start": 203.54,
+     "end": 204.62,
+     "score": 0.369,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 203.54,
+     "global_start": 203.54
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "tag": "",
+   "text": "In the darkest depths",
+   "start": 205.64,
+   "end": 207.87,
+   "hand_start": 205.3,
+   "dev": 0.34,
+   "confidence": 0.442,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 205.64,
+   "words": [
+    {
+     "w": "In",
+     "start": 205.64,
+     "end": 205.76,
+     "score": 0.703,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 205.64,
+     "global_start": 205.64
+    },
+    {
+     "w": "the",
+     "start": 205.78,
+     "end": 205.9,
+     "score": 0.43,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 205.78,
+     "global_start": 205.78
+    },
+    {
+     "w": "darkest",
+     "start": 206.0,
+     "end": 206.7,
+     "score": 0.429,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 206.0,
+     "global_start": 206.0
+    },
+    {
+     "w": "depths",
+     "start": 206.74,
+     "end": 207.87,
+     "score": 0.205,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 206.74,
+     "global_start": 206.74
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "tag": "",
+   "text": "of the Dreaming they thrive",
+   "start": 207.6,
+   "end": 211.89,
+   "hand_start": 207.87,
+   "dev": -0.27,
+   "confidence": 0.321,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.18,
+   "global_start": 207.6,
+   "words": [
+    {
+     "w": "of",
+     "start": 207.6,
+     "end": 207.84,
+     "score": 0.219,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 207.6,
+     "global_start": 207.6
+    },
+    {
+     "w": "the",
+     "start": 207.88,
+     "end": 208.0,
+     "score": 0.393,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 207.88,
+     "global_start": 207.88
+    },
+    {
+     "w": "Dreaming",
+     "start": 208.18,
+     "end": 208.94,
+     "score": 0.257,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 208.18,
+     "global_start": 208.18
+    },
+    {
+     "w": "they",
+     "start": 209.02,
+     "end": 209.24,
+     "score": 0.337,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 209.02,
+     "global_start": 209.02
+    },
+    {
+     "w": "thrive",
+     "start": 209.36,
+     "end": 211.89,
+     "score": 0.397,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 209.36,
+     "global_start": 209.36
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "tag": "",
+   "text": "Upon the dismal wastes",
+   "start": 211.94,
+   "end": 214.09,
+   "hand_start": 211.89,
+   "dev": 0.05,
+   "confidence": 0.387,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.24,
+   "global_start": 211.94,
+   "words": [
+    {
+     "w": "Upon",
+     "start": 211.94,
+     "end": 212.38,
+     "score": 0.364,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 211.94,
+     "global_start": 211.94
+    },
+    {
+     "w": "the",
+     "start": 212.46,
+     "end": 212.6,
+     "score": 0.364,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 212.46,
+     "global_start": 212.46
+    },
+    {
+     "w": "dismal",
+     "start": 212.84,
+     "end": 213.54,
+     "score": 0.383,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 212.84,
+     "global_start": 212.84
+    },
+    {
+     "w": "wastes",
+     "start": 213.62,
+     "end": 214.09,
+     "score": 0.435,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 213.62,
+     "global_start": 213.62
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "tag": "",
+   "text": "of imagination they find life",
+   "start": 214.02,
+   "end": 218.94,
+   "hand_start": 214.09,
+   "dev": -0.07,
+   "confidence": 0.603,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.16,
+   "global_start": 214.02,
+   "words": [
+    {
+     "w": "of",
+     "start": 214.02,
+     "end": 214.18,
+     "score": 0.632,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 214.02,
+     "global_start": 214.02
+    },
+    {
+     "w": "imagination",
+     "start": 214.22,
+     "end": 215.0,
+     "score": 0.427,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 214.22,
+     "global_start": 214.22
+    },
+    {
+     "w": "they",
+     "start": 215.16,
+     "end": 215.4,
+     "score": 0.349,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 215.16,
+     "global_start": 215.16
+    },
+    {
+     "w": "find",
+     "start": 215.5,
+     "end": 215.88,
+     "score": 0.937,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 215.5,
+     "global_start": 215.5
+    },
+    {
+     "w": "life",
+     "start": 215.94,
+     "end": 218.94,
+     "score": 0.671,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 215.94,
+     "global_start": 215.94
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "tag": "",
+   "text": "Floating in the vast fields of infinite Cosmos",
+   "start": 233.28,
+   "end": 236.78,
+   "hand_start": 233.71,
+   "dev": -0.43,
+   "confidence": 0.285,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.34,
+   "global_start": 233.28,
+   "words": [
+    {
+     "w": "Floating",
+     "start": 233.28,
+     "end": 233.8,
+     "score": 0.193,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 233.28,
+     "global_start": 233.28
+    },
+    {
+     "w": "in",
+     "start": 233.88,
+     "end": 234.02,
+     "score": 0.1,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 233.88,
+     "global_start": 233.88
+    },
+    {
+     "w": "the",
+     "start": 234.06,
+     "end": 234.18,
+     "score": 0.446,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 234.06,
+     "global_start": 234.06
+    },
+    {
+     "w": "vast",
+     "start": 234.52,
+     "end": 234.78,
+     "score": 0.379,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 234.52,
+     "global_start": 234.52
+    },
+    {
+     "w": "fields",
+     "start": 234.8,
+     "end": 235.04,
+     "score": 0.186,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 234.8,
+     "global_start": 234.8
+    },
+    {
+     "w": "of",
+     "start": 235.08,
+     "end": 235.22,
+     "score": 0.366,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 235.08,
+     "global_start": 235.08
+    },
+    {
+     "w": "infinite",
+     "start": 235.32,
+     "end": 235.68,
+     "score": 0.134,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 235.32,
+     "global_start": 235.32
+    },
+    {
+     "w": "Cosmos",
+     "start": 235.72,
+     "end": 236.78,
+     "score": 0.476,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 235.72,
+     "global_start": 235.72
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "tag": "",
+   "text": "I breathe the very essence of the true Chaos",
+   "start": 237.26,
+   "end": 240.5,
+   "hand_start": 237.12,
+   "dev": 0.14,
+   "confidence": 0.296,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.38,
+   "global_start": 237.26,
+   "words": [
+    {
+     "w": "I",
+     "start": 237.26,
+     "end": 237.3,
+     "score": 0.734,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 237.26,
+     "global_start": 237.26
+    },
+    {
+     "w": "breathe",
+     "start": 237.32,
+     "end": 237.5,
+     "score": 0.132,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 237.32,
+     "global_start": 237.32
+    },
+    {
+     "w": "the",
+     "start": 237.5,
+     "end": 237.72,
+     "score": 0.111,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 237.5,
+     "global_start": 237.5
+    },
+    {
+     "w": "very",
+     "start": 237.86,
+     "end": 238.0,
+     "score": 0.19,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 237.86,
+     "global_start": 237.86
+    },
+    {
+     "w": "essence",
+     "start": 238.38,
+     "end": 238.86,
+     "score": 0.312,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 238.38,
+     "global_start": 238.38
+    },
+    {
+     "w": "of",
+     "start": 238.88,
+     "end": 239.02,
+     "score": 0.544,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 238.88,
+     "global_start": 238.88
+    },
+    {
+     "w": "the",
+     "start": 239.06,
+     "end": 239.16,
+     "score": 0.333,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 239.06,
+     "global_start": 239.06
+    },
+    {
+     "w": "true",
+     "start": 239.18,
+     "end": 239.5,
+     "score": 0.068,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 239.18,
+     "global_start": 239.18
+    },
+    {
+     "w": "Chaos",
+     "start": 239.52,
+     "end": 240.5,
+     "score": 0.243,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 239.52,
+     "global_start": 239.52
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "tag": "",
+   "text": "Ivory bells ring for my return in a somber chime",
+   "start": 241.1,
+   "end": 244.69,
+   "hand_start": 240.91,
+   "dev": 0.19,
+   "confidence": 0.367,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 241.1,
+   "words": [
+    {
+     "w": "Ivory",
+     "start": 241.1,
+     "end": 241.38,
+     "score": 0.285,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 241.1,
+     "global_start": 241.1
+    },
+    {
+     "w": "bells",
+     "start": 241.4,
+     "end": 241.7,
+     "score": 0.177,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 241.4,
+     "global_start": 241.4
+    },
+    {
+     "w": "ring",
+     "start": 241.72,
+     "end": 241.88,
+     "score": 0.067,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 241.72,
+     "global_start": 241.72
+    },
+    {
+     "w": "for",
+     "start": 242.14,
+     "end": 242.34,
+     "score": 0.191,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 242.14,
+     "global_start": 242.14
+    },
+    {
+     "w": "my",
+     "start": 242.36,
+     "end": 242.54,
+     "score": 0.342,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 242.36,
+     "global_start": 242.36
+    },
+    {
+     "w": "return",
+     "start": 242.54,
+     "end": 243.0,
+     "score": 0.162,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 242.54,
+     "global_start": 242.54
+    },
+    {
+     "w": "in",
+     "start": 243.08,
+     "end": 243.18,
+     "score": 0.747,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 243.08,
+     "global_start": 243.08
+    },
+    {
+     "w": "a",
+     "start": 243.2,
+     "end": 243.24,
+     "score": 0.726,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 243.2,
+     "global_start": 243.2
+    },
+    {
+     "w": "somber",
+     "start": 243.28,
+     "end": 243.56,
+     "score": 0.36,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 243.28,
+     "global_start": 243.28
+    },
+    {
+     "w": "chime",
+     "start": 243.58,
+     "end": 244.69,
+     "score": 0.618,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 243.58,
+     "global_start": 243.58
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "tag": "",
+   "text": "Through the endless and ruthless chasm of time",
+   "start": 244.69,
+   "end": 248.22,
+   "hand_start": 244.69,
+   "dev": 0.0,
+   "confidence": 0.173,
+   "source": "hand",
+   "agree": 0.0,
+   "check": true,
+   "max_gap": 0.28,
+   "global_start": 244.7,
+   "words": [
+    {
+     "w": "Through",
+     "start": 244.7,
+     "end": 244.92,
+     "score": 0.165,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 245.38,
+     "global_start": 244.7
+    },
+    {
+     "w": "the",
+     "start": 244.92,
+     "end": 245.04,
+     "score": 0.187,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 264.36,
+     "global_start": 244.92
+    },
+    {
+     "w": "endless",
+     "start": 245.24,
+     "end": 245.74,
+     "score": 0.343,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 266.48,
+     "global_start": 245.24
+    },
+    {
+     "w": "and",
+     "start": 246.02,
+     "end": 246.16,
+     "score": 0.325,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 271.7,
+     "global_start": 246.02
+    },
+    {
+     "w": "ruthless",
+     "start": 246.2,
+     "end": 246.72,
+     "score": 0.199,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 275.76,
+     "global_start": 246.2
+    },
+    {
+     "w": "chasm",
+     "start": 246.86,
+     "end": 247.08,
+     "score": 0.051,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 283.46,
+     "global_start": 246.86
+    },
+    {
+     "w": "of",
+     "start": 247.18,
+     "end": 247.3,
+     "score": 0.041,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 284.04,
+     "global_start": 263.84
+    },
+    {
+     "w": "time",
+     "start": 247.34,
+     "end": 248.22,
+     "score": 0.077,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 285.02,
+     "global_start": 267.66
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "tag": "",
+   "text": "I dream…",
+   "start": 248.74,
+   "end": 292.16,
+   "hand_start": 248.74,
+   "dev": 0.0,
+   "confidence": 0.327,
+   "source": "hand",
+   "agree": 0.0,
+   "check": true,
+   "max_gap": 22.74,
+   "global_start": 272.68,
+   "words": [
+    {
+     "w": "I",
+     "start": 267.62,
+     "end": 267.66,
+     "score": 0.308,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 290.2,
+     "global_start": 272.68
+    },
+    {
+     "w": "dream…",
+     "start": 290.4,
+     "end": 292.16,
+     "score": 0.346,
+     "agree": false,
+     "from": "context",
+     "context_start": 290.4,
+     "global_start": 274.28
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "tag": "",
+   "text": "All was hidden",
+   "start": 305.03,
+   "end": 307.45,
+   "hand_start": 305.03,
+   "dev": 0.0,
+   "confidence": 0.309,
+   "source": "hand",
+   "agree": 0.0,
+   "check": true,
+   "max_gap": 0.0,
+   "global_start": 283.36,
+   "words": [
+    {
+     "w": "All",
+     "start": 304.9,
+     "end": 305.18,
+     "score": 0.172,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 288.18,
+     "global_start": 283.36
+    },
+    {
+     "w": "was",
+     "start": 305.18,
+     "end": 305.76,
+     "score": 0.513,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 288.58,
+     "global_start": 288.58
+    },
+    {
+     "w": "hidden",
+     "start": 305.76,
+     "end": 307.45,
+     "score": 0.243,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 289.88,
+     "global_start": 289.88
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "tag": "",
+   "text": "Beyond a velvet ebon face",
+   "start": 307.22,
+   "end": 311.5,
+   "hand_start": 307.45,
+   "dev": -0.23,
+   "confidence": 0.297,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.32,
+   "global_start": 307.22,
+   "words": [
+    {
+     "w": "Beyond",
+     "start": 307.22,
+     "end": 308.04,
+     "score": 0.224,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 307.22,
+     "global_start": 307.22
+    },
+    {
+     "w": "a",
+     "start": 308.18,
+     "end": 308.22,
+     "score": 0.447,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 308.18,
+     "global_start": 308.18
+    },
+    {
+     "w": "velvet",
+     "start": 308.54,
+     "end": 309.38,
+     "score": 0.416,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 308.54,
+     "global_start": 308.54
+    },
+    {
+     "w": "ebon",
+     "start": 309.6,
+     "end": 310.06,
+     "score": 0.228,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 309.6,
+     "global_start": 309.6
+    },
+    {
+     "w": "face",
+     "start": 310.16,
+     "end": 311.5,
+     "score": 0.169,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 310.16,
+     "global_start": 310.16
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "tag": "",
+   "text": "As bright as blackened stars",
+   "start": 311.88,
+   "end": 314.42,
+   "hand_start": 311.5,
+   "dev": 0.38,
+   "confidence": 0.516,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.16,
+   "global_start": 311.88,
+   "words": [
+    {
+     "w": "As",
+     "start": 311.88,
+     "end": 312.12,
+     "score": 0.61,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 311.88,
+     "global_start": 311.88
+    },
+    {
+     "w": "bright",
+     "start": 312.24,
+     "end": 312.76,
+     "score": 0.393,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 312.24,
+     "global_start": 312.24
+    },
+    {
+     "w": "as",
+     "start": 312.82,
+     "end": 313.04,
+     "score": 0.639,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 312.82,
+     "global_start": 312.82
+    },
+    {
+     "w": "blackened",
+     "start": 313.2,
+     "end": 313.7,
+     "score": 0.189,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 313.2,
+     "global_start": 313.2
+    },
+    {
+     "w": "stars",
+     "start": 313.78,
+     "end": 314.42,
+     "score": 0.751,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 313.78,
+     "global_start": 313.78
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "tag": "",
+   "text": "And the pearls beneath the crystal lakes",
+   "start": 314.62,
+   "end": 318.44,
+   "hand_start": 315.0,
+   "dev": -0.38,
+   "confidence": 0.282,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.32,
+   "global_start": 314.62,
+   "words": [
+    {
+     "w": "And",
+     "start": 314.62,
+     "end": 314.8,
+     "score": 0.274,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 314.62,
+     "global_start": 314.62
+    },
+    {
+     "w": "the",
+     "start": 314.8,
+     "end": 314.9,
+     "score": 0.055,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 314.8,
+     "global_start": 314.8
+    },
+    {
+     "w": "pearls",
+     "start": 315.04,
+     "end": 315.46,
+     "score": 0.236,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 315.04,
+     "global_start": 315.04
+    },
+    {
+     "w": "beneath",
+     "start": 315.78,
+     "end": 316.34,
+     "score": 0.238,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 315.78,
+     "global_start": 315.78
+    },
+    {
+     "w": "the",
+     "start": 316.38,
+     "end": 316.54,
+     "score": 0.3,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 316.38,
+     "global_start": 316.38
+    },
+    {
+     "w": "crystal",
+     "start": 316.82,
+     "end": 317.36,
+     "score": 0.475,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 316.82,
+     "global_start": 316.82
+    },
+    {
+     "w": "lakes",
+     "start": 317.5,
+     "end": 318.44,
+     "score": 0.397,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 317.5,
+     "global_start": 317.5
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "tag": "",
+   "text": "I take a step",
+   "start": 318.79,
+   "end": 320.9,
+   "hand_start": 318.79,
+   "dev": 0.0,
+   "confidence": 0.608,
+   "source": "hand",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.16,
+   "global_start": 319.46,
+   "words": [
+    {
+     "w": "I",
+     "start": 319.46,
+     "end": 319.5,
+     "score": 0.945,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 319.46,
+     "global_start": 319.46
+    },
+    {
+     "w": "take",
+     "start": 319.66,
+     "end": 320.16,
+     "score": 0.52,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 319.66,
+     "global_start": 319.66
+    },
+    {
+     "w": "a",
+     "start": 320.16,
+     "end": 320.2,
+     "score": 0.212,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 320.16,
+     "global_start": 320.16
+    },
+    {
+     "w": "step",
+     "start": 320.28,
+     "end": 320.9,
+     "score": 0.757,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 320.28,
+     "global_start": 320.28
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "tag": "",
+   "text": "Set loose the grief I breed within",
+   "start": 321.98,
+   "end": 325.38,
+   "hand_start": 322.17,
+   "dev": -0.19,
+   "confidence": 0.449,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.38,
+   "global_start": 321.98,
+   "words": [
+    {
+     "w": "Set",
+     "start": 321.98,
+     "end": 322.3,
+     "score": 0.599,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 321.98,
+     "global_start": 321.98
+    },
+    {
+     "w": "loose",
+     "start": 322.42,
+     "end": 322.86,
+     "score": 0.441,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 322.42,
+     "global_start": 322.42
+    },
+    {
+     "w": "the",
+     "start": 322.88,
+     "end": 323.04,
+     "score": 0.358,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 322.88,
+     "global_start": 322.88
+    },
+    {
+     "w": "grief",
+     "start": 323.28,
+     "end": 323.74,
+     "score": 0.368,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 323.28,
+     "global_start": 323.28
+    },
+    {
+     "w": "I",
+     "start": 324.12,
+     "end": 324.16,
+     "score": 0.876,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 324.12,
+     "global_start": 324.12
+    },
+    {
+     "w": "breed",
+     "start": 324.26,
+     "end": 324.62,
+     "score": 0.207,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 324.26,
+     "global_start": 324.26
+    },
+    {
+     "w": "within",
+     "start": 324.68,
+     "end": 325.38,
+     "score": 0.295,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 324.68,
+     "global_start": 324.68
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "tag": "",
+   "text": "My Mistress waits for me",
+   "start": 326.62,
+   "end": 328.82,
+   "hand_start": 326.31,
+   "dev": 0.31,
+   "confidence": 0.368,
+   "source": "aligned",
+   "agree": 0.8,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 326.62,
+   "words": [
+    {
+     "w": "My",
+     "start": 326.62,
+     "end": 326.96,
+     "score": 0.14,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 326.62,
+     "global_start": 326.62
+    },
+    {
+     "w": "Mistress",
+     "start": 327.08,
+     "end": 327.86,
+     "score": 0.306,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 327.08,
+     "global_start": 327.08
+    },
+    {
+     "w": "waits",
+     "start": 327.98,
+     "end": 328.38,
+     "score": 0.584,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 327.98,
+     "global_start": 327.98
+    },
+    {
+     "w": "for",
+     "start": 328.4,
+     "end": 328.66,
+     "score": 0.447,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 328.4,
+     "global_start": 328.4
+    },
+    {
+     "w": "me",
+     "start": 328.66,
+     "end": 328.82,
+     "score": 0.364,
+     "agree": false,
+     "from": "context",
+     "context_start": 328.66,
+     "global_start": 328.66
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "tag": "",
+   "text": "Impatiently beyond the Grieving Gates…",
+   "start": 329.42,
+   "end": 334.1,
+   "hand_start": 329.52,
+   "dev": -0.1,
+   "confidence": 0.186,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.3,
+   "global_start": 329.42,
+   "words": [
+    {
+     "w": "Impatiently",
+     "start": 329.42,
+     "end": 330.44,
+     "score": 0.258,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 329.42,
+     "global_start": 329.42
+    },
+    {
+     "w": "beyond",
+     "start": 330.48,
+     "end": 331.16,
+     "score": 0.259,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 330.48,
+     "global_start": 330.48
+    },
+    {
+     "w": "the",
+     "start": 331.16,
+     "end": 331.34,
+     "score": 0.193,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 331.16,
+     "global_start": 331.16
+    },
+    {
+     "w": "Grieving",
+     "start": 331.64,
+     "end": 332.22,
+     "score": 0.146,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 331.64,
+     "global_start": 331.64
+    },
+    {
+     "w": "Gates…",
+     "start": 332.34,
+     "end": 334.1,
+     "score": 0.074,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 332.34,
+     "global_start": 358.48
+    }
+   ]
+  }
+ ]
+}

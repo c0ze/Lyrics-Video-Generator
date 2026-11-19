@@ -1,0 +1,1413 @@
+{
+ "title": "Shamanic Flames",
+ "audio": "03 Shamanic Flames.flac",
+ "source_lrc": "03 Shamanic Flames.lrc",
+ "method": "htdemucs vocal stem -> torchaudio MMS_FA forced alignment, each line inside its hand-stamped window, checked by a pass with each line's neighbours in a wider window",
+ "generated": "2026-11-20",
+ "units": "seconds",
+ "notes": "start/end: aligned onset/offset (line start falls back to hand_start when its words do not agree between the two passes). hand_start: the hand-stamped LRC time. dev = start - hand_start. score/confidence: mean CTC posterior (0..1); sung vowels score low even when placed right. agree: the anchored and the context pass put the word start within 0.35 s; rating comes from the share of agreeing words.",
+ "confidence": 0.466,
+ "rating": "medium",
+ "summary": {
+  "lines": 22,
+  "words": 101,
+  "mean_word_score": 0.51,
+  "word_agreement": 0.97,
+  "line_agreement": 0.727,
+  "line_median_offset": 0.2,
+  "check_lines": [
+   2,
+   8,
+   9,
+   13
+  ],
+  "ok_words": 0.822,
+  "confidence": "medium"
+ },
+ "lines": [
+  {
+   "i": 0,
+   "tag": "",
+   "text": "Journeying to the other realms",
+   "start": 84.2,
+   "end": 88.36,
+   "hand_start": 84.23,
+   "dev": -0.03,
+   "confidence": 0.086,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.34,
+   "global_start": 0.78,
+   "words": [
+    {
+     "w": "Journeying",
+     "start": 84.2,
+     "end": 85.2,
+     "score": 0.103,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 84.2,
+     "global_start": 0.78
+    },
+    {
+     "w": "to",
+     "start": 85.38,
+     "end": 85.52,
+     "score": 0.047,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 85.38,
+     "global_start": 18.72
+    },
+    {
+     "w": "the",
+     "start": 85.58,
+     "end": 85.7,
+     "score": 0.062,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 85.58,
+     "global_start": 23.14
+    },
+    {
+     "w": "other",
+     "start": 85.88,
+     "end": 86.44,
+     "score": 0.139,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 85.88,
+     "global_start": 25.58
+    },
+    {
+     "w": "realms",
+     "start": 86.78,
+     "end": 88.36,
+     "score": 0.081,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 86.78,
+     "global_start": 33.3
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "tag": "",
+   "text": "To the underworld, to the upperworld",
+   "start": 90.81,
+   "end": 114.58,
+   "hand_start": 90.81,
+   "dev": 0.0,
+   "confidence": 0.066,
+   "source": "hand",
+   "agree": 1.0,
+   "check": true,
+   "max_gap": 11.66,
+   "global_start": 40.84,
+   "words": [
+    {
+     "w": "To",
+     "start": 90.7,
+     "end": 90.84,
+     "score": 0.049,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.7,
+     "global_start": 40.84
+    },
+    {
+     "w": "the",
+     "start": 90.92,
+     "end": 91.02,
+     "score": 0.051,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 90.92,
+     "global_start": 41.14
+    },
+    {
+     "w": "underworld,",
+     "start": 91.2,
+     "end": 94.2,
+     "score": 0.115,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 91.2,
+     "global_start": 49.58
+    },
+    {
+     "w": "to",
+     "start": 95.04,
+     "end": 98.04,
+     "score": 0.07,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 95.04,
+     "global_start": 74.04
+    },
+    {
+     "w": "the",
+     "start": 109.7,
+     "end": 109.82,
+     "score": 0.066,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 109.7,
+     "global_start": 74.82
+    },
+    {
+     "w": "upperworld",
+     "start": 111.58,
+     "end": 114.58,
+     "score": 0.046,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 111.58,
+     "global_start": 75.74
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "tag": "",
+   "text": "Hear the chanting of 'the master'",
+   "start": 129.03,
+   "end": 133.3,
+   "hand_start": 129.03,
+   "dev": 0.0,
+   "confidence": 0.845,
+   "source": "hand",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 129.08,
+   "words": [
+    {
+     "w": "Hear",
+     "start": 130.94,
+     "end": 131.32,
+     "score": 0.452,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 130.94,
+     "global_start": 129.08
+    },
+    {
+     "w": "the",
+     "start": 131.32,
+     "end": 131.44,
+     "score": 0.824,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 131.32,
+     "global_start": 131.32
+    },
+    {
+     "w": "chanting",
+     "start": 131.56,
+     "end": 132.2,
+     "score": 0.931,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 131.56,
+     "global_start": 131.56
+    },
+    {
+     "w": "of",
+     "start": 132.28,
+     "end": 132.4,
+     "score": 0.991,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 132.28,
+     "global_start": 132.28
+    },
+    {
+     "w": "'the",
+     "start": 132.46,
+     "end": 132.58,
+     "score": 0.914,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 132.46,
+     "global_start": 132.46
+    },
+    {
+     "w": "master'",
+     "start": 132.68,
+     "end": 133.3,
+     "score": 0.957,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 132.68,
+     "global_start": 132.68
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "tag": "",
+   "text": "Beyond the majestic mountains",
+   "start": 135.1,
+   "end": 139.26,
+   "hand_start": 135.54,
+   "dev": -0.44,
+   "confidence": 0.8,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 1.18,
+   "global_start": 135.1,
+   "words": [
+    {
+     "w": "Beyond",
+     "start": 135.1,
+     "end": 135.72,
+     "score": 0.867,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 135.1,
+     "global_start": 135.1
+    },
+    {
+     "w": "the",
+     "start": 136.18,
+     "end": 136.28,
+     "score": 0.917,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 136.18,
+     "global_start": 136.18
+    },
+    {
+     "w": "majestic",
+     "start": 136.32,
+     "end": 137.18,
+     "score": 0.941,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 136.32,
+     "global_start": 136.32
+    },
+    {
+     "w": "mountains",
+     "start": 138.36,
+     "end": 139.26,
+     "score": 0.476,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 138.36,
+     "global_start": 138.36
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "tag": "",
+   "text": "That rise from the lands of Typhon",
+   "start": 139.82,
+   "end": 142.52,
+   "hand_start": 139.86,
+   "dev": -0.04,
+   "confidence": 0.693,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.2,
+   "global_start": 139.82,
+   "words": [
+    {
+     "w": "That",
+     "start": 139.82,
+     "end": 140.04,
+     "score": 0.355,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 139.82,
+     "global_start": 139.82
+    },
+    {
+     "w": "rise",
+     "start": 140.2,
+     "end": 140.6,
+     "score": 0.869,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 140.2,
+     "global_start": 140.2
+    },
+    {
+     "w": "from",
+     "start": 140.8,
+     "end": 140.98,
+     "score": 0.994,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 140.8,
+     "global_start": 140.8
+    },
+    {
+     "w": "the",
+     "start": 141.02,
+     "end": 141.12,
+     "score": 0.931,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 141.02,
+     "global_start": 141.02
+    },
+    {
+     "w": "lands",
+     "start": 141.2,
+     "end": 141.6,
+     "score": 0.408,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 141.2,
+     "global_start": 141.2
+    },
+    {
+     "w": "of",
+     "start": 141.66,
+     "end": 141.82,
+     "score": 0.987,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 141.66,
+     "global_start": 141.66
+    },
+    {
+     "w": "Typhon",
+     "start": 141.92,
+     "end": 142.52,
+     "score": 0.309,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 141.92,
+     "global_start": 141.92
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "tag": "",
+   "text": "Feel the beats of the drum",
+   "start": 144.01,
+   "end": 149.55,
+   "hand_start": 144.01,
+   "dev": 0.0,
+   "confidence": 0.82,
+   "source": "hand",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.26,
+   "global_start": 144.04,
+   "words": [
+    {
+     "w": "Feel",
+     "start": 145.98,
+     "end": 146.38,
+     "score": 0.793,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 145.98,
+     "global_start": 144.04
+    },
+    {
+     "w": "the",
+     "start": 146.38,
+     "end": 146.5,
+     "score": 0.776,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 146.38,
+     "global_start": 146.38
+    },
+    {
+     "w": "beats",
+     "start": 146.62,
+     "end": 147.1,
+     "score": 0.96,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 146.62,
+     "global_start": 146.62
+    },
+    {
+     "w": "of",
+     "start": 147.36,
+     "end": 147.5,
+     "score": 0.954,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 147.36,
+     "global_start": 147.36
+    },
+    {
+     "w": "the",
+     "start": 147.56,
+     "end": 147.66,
+     "score": 0.705,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 147.56,
+     "global_start": 147.56
+    },
+    {
+     "w": "drum",
+     "start": 147.76,
+     "end": 149.55,
+     "score": 0.734,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 147.76,
+     "global_start": 147.76
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "tag": "",
+   "text": "That come by the dancing winds",
+   "start": 149.46,
+   "end": 152.88,
+   "hand_start": 149.55,
+   "dev": -0.09,
+   "confidence": 0.87,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.84,
+   "global_start": 149.46,
+   "words": [
+    {
+     "w": "That",
+     "start": 149.46,
+     "end": 149.64,
+     "score": 0.756,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 149.46,
+     "global_start": 149.46
+    },
+    {
+     "w": "come",
+     "start": 149.72,
+     "end": 150.1,
+     "score": 0.97,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 149.72,
+     "global_start": 149.72
+    },
+    {
+     "w": "by",
+     "start": 150.14,
+     "end": 150.52,
+     "score": 0.949,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 150.14,
+     "global_start": 150.14
+    },
+    {
+     "w": "the",
+     "start": 151.36,
+     "end": 151.46,
+     "score": 0.893,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 151.36,
+     "global_start": 151.36
+    },
+    {
+     "w": "dancing",
+     "start": 151.56,
+     "end": 152.18,
+     "score": 0.772,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 151.56,
+     "global_start": 151.56
+    },
+    {
+     "w": "winds",
+     "start": 152.28,
+     "end": 152.88,
+     "score": 0.879,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 152.28,
+     "global_start": 152.28
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "tag": "",
+   "text": "Each beat to the heart, each beat to the soul",
+   "start": 154.2,
+   "end": 215.22,
+   "hand_start": 154.2,
+   "dev": 0.0,
+   "confidence": 0.572,
+   "source": "hand",
+   "agree": 1.0,
+   "check": true,
+   "max_gap": 32.46,
+   "global_start": 153.92,
+   "words": [
+    {
+     "w": "Each",
+     "start": 153.92,
+     "end": 154.2,
+     "score": 0.943,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 153.92,
+     "global_start": 153.92
+    },
+    {
+     "w": "beat",
+     "start": 154.32,
+     "end": 154.64,
+     "score": 0.938,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 154.32,
+     "global_start": 154.32
+    },
+    {
+     "w": "to",
+     "start": 154.76,
+     "end": 154.88,
+     "score": 0.514,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 154.76,
+     "global_start": 154.76
+    },
+    {
+     "w": "the",
+     "start": 154.98,
+     "end": 155.08,
+     "score": 0.771,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 154.98,
+     "global_start": 154.98
+    },
+    {
+     "w": "heart,",
+     "start": 155.2,
+     "end": 155.78,
+     "score": 0.832,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 155.2,
+     "global_start": 155.2
+    },
+    {
+     "w": "each",
+     "start": 157.78,
+     "end": 158.02,
+     "score": 0.154,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 157.78,
+     "global_start": 157.78
+    },
+    {
+     "w": "beat",
+     "start": 158.12,
+     "end": 158.5,
+     "score": 0.621,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 158.12,
+     "global_start": 158.12
+    },
+    {
+     "w": "to",
+     "start": 158.74,
+     "end": 161.74,
+     "score": 0.462,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 158.74,
+     "global_start": 158.74
+    },
+    {
+     "w": "the",
+     "start": 194.2,
+     "end": 197.2,
+     "score": 0.206,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 194.2,
+     "global_start": 170.4
+    },
+    {
+     "w": "soul",
+     "start": 212.22,
+     "end": 215.22,
+     "score": 0.279,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 212.22,
+     "global_start": 183.66
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "tag": "",
+   "text": "Secrets",
+   "start": 265.68,
+   "end": 268.49,
+   "hand_start": 265.68,
+   "dev": 0.0,
+   "confidence": 0.259,
+   "source": "hand",
+   "agree": 0.0,
+   "check": true,
+   "max_gap": 0.0,
+   "global_start": 196.7,
+   "words": [
+    {
+     "w": "Secrets",
+     "start": 265.68,
+     "end": 268.49,
+     "score": 0.259,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 196.7,
+     "global_start": 196.7
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "tag": "",
+   "text": "Of these ancient lands",
+   "start": 268.48,
+   "end": 271.14,
+   "hand_start": 268.49,
+   "dev": -0.01,
+   "confidence": 0.315,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.2,
+   "global_start": 223.82,
+   "words": [
+    {
+     "w": "Of",
+     "start": 268.48,
+     "end": 268.58,
+     "score": 0.544,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 268.48,
+     "global_start": 223.82
+    },
+    {
+     "w": "these",
+     "start": 268.6,
+     "end": 268.9,
+     "score": 0.159,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 268.6,
+     "global_start": 233.6
+    },
+    {
+     "w": "ancient",
+     "start": 268.92,
+     "end": 270.04,
+     "score": 0.297,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 268.92,
+     "global_start": 250.34
+    },
+    {
+     "w": "lands",
+     "start": 270.24,
+     "end": 271.14,
+     "score": 0.258,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 270.24,
+     "global_start": 270.24
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "tag": "",
+   "text": "Power",
+   "start": 271.96,
+   "end": 274.88,
+   "hand_start": 271.97,
+   "dev": -0.01,
+   "confidence": 0.204,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.0,
+   "global_start": 271.96,
+   "words": [
+    {
+     "w": "Power",
+     "start": 271.96,
+     "end": 274.88,
+     "score": 0.204,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 271.96,
+     "global_start": 271.96
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "tag": "",
+   "text": "What once were alive",
+   "start": 274.72,
+   "end": 283.3,
+   "hand_start": 274.88,
+   "dev": -0.16,
+   "confidence": 0.292,
+   "source": "aligned",
+   "agree": 0.75,
+   "check": false,
+   "max_gap": 1.54,
+   "global_start": 274.72,
+   "words": [
+    {
+     "w": "What",
+     "start": 274.72,
+     "end": 274.98,
+     "score": 0.257,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 274.72,
+     "global_start": 274.72
+    },
+    {
+     "w": "once",
+     "start": 275.2,
+     "end": 275.7,
+     "score": 0.357,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 275.2,
+     "global_start": 275.2
+    },
+    {
+     "w": "were",
+     "start": 275.76,
+     "end": 278.76,
+     "score": 0.223,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 275.54,
+     "global_start": 275.54
+    },
+    {
+     "w": "alive",
+     "start": 280.3,
+     "end": 283.3,
+     "score": 0.332,
+     "agree": false,
+     "from": "context",
+     "context_start": 280.3,
+     "global_start": 280.3
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "tag": "",
+   "text": "Desire",
+   "start": 316.08,
+   "end": 318.97,
+   "hand_start": 316.08,
+   "dev": 0.0,
+   "confidence": 0.477,
+   "source": "hand",
+   "agree": 0.0,
+   "check": true,
+   "max_gap": 0.0,
+   "global_start": 285.78,
+   "words": [
+    {
+     "w": "Desire",
+     "start": 316.0,
+     "end": 318.97,
+     "score": 0.477,
+     "agree": false,
+     "from": "anchored",
+     "context_start": 285.78,
+     "global_start": 285.78
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "tag": "",
+   "text": "For the knowledge of the past",
+   "start": 318.92,
+   "end": 322.45,
+   "hand_start": 318.97,
+   "dev": -0.05,
+   "confidence": 0.599,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.18,
+   "global_start": 318.92,
+   "words": [
+    {
+     "w": "For",
+     "start": 318.92,
+     "end": 319.14,
+     "score": 0.85,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 318.92,
+     "global_start": 318.92
+    },
+    {
+     "w": "the",
+     "start": 319.16,
+     "end": 319.28,
+     "score": 0.805,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 319.16,
+     "global_start": 319.16
+    },
+    {
+     "w": "knowledge",
+     "start": 319.32,
+     "end": 320.4,
+     "score": 0.309,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 319.32,
+     "global_start": 319.32
+    },
+    {
+     "w": "of",
+     "start": 320.58,
+     "end": 320.7,
+     "score": 0.534,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 320.58,
+     "global_start": 320.58
+    },
+    {
+     "w": "the",
+     "start": 320.72,
+     "end": 320.84,
+     "score": 0.647,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 320.72,
+     "global_start": 320.72
+    },
+    {
+     "w": "past",
+     "start": 320.92,
+     "end": 322.45,
+     "score": 0.447,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 320.92,
+     "global_start": 320.92
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "tag": "",
+   "text": "Fear",
+   "start": 322.46,
+   "end": 325.36,
+   "hand_start": 322.45,
+   "dev": 0.01,
+   "confidence": 0.262,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.0,
+   "global_start": 322.46,
+   "words": [
+    {
+     "w": "Fear",
+     "start": 322.46,
+     "end": 325.36,
+     "score": 0.262,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 322.46,
+     "global_start": 322.46
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "tag": "",
+   "text": "Of 'them'",
+   "start": 325.16,
+   "end": 328.46,
+   "hand_start": 325.37,
+   "dev": -0.21,
+   "confidence": 0.348,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.1,
+   "global_start": 325.16,
+   "words": [
+    {
+     "w": "Of",
+     "start": 325.16,
+     "end": 325.36,
+     "score": 0.302,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 325.16,
+     "global_start": 325.16
+    },
+    {
+     "w": "'them'",
+     "start": 325.46,
+     "end": 328.46,
+     "score": 0.393,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 325.46,
+     "global_start": 325.46
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "tag": "",
+   "text": "May you join together eternally",
+   "start": 355.0,
+   "end": 357.14,
+   "hand_start": 354.81,
+   "dev": 0.19,
+   "confidence": 0.69,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.06,
+   "global_start": 355.0,
+   "words": [
+    {
+     "w": "May",
+     "start": 355.0,
+     "end": 355.2,
+     "score": 0.668,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 355.0,
+     "global_start": 355.0
+    },
+    {
+     "w": "you",
+     "start": 355.26,
+     "end": 355.38,
+     "score": 0.614,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 355.26,
+     "global_start": 355.26
+    },
+    {
+     "w": "join",
+     "start": 355.42,
+     "end": 355.74,
+     "score": 0.864,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 355.42,
+     "global_start": 355.42
+    },
+    {
+     "w": "together",
+     "start": 355.78,
+     "end": 356.3,
+     "score": 0.724,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 355.78,
+     "global_start": 355.78
+    },
+    {
+     "w": "eternally",
+     "start": 356.32,
+     "end": 357.14,
+     "score": 0.579,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 356.32,
+     "global_start": 356.32
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "tag": "",
+   "text": "And may the shamans dance with the spirits again",
+   "start": 359.2,
+   "end": 364.52,
+   "hand_start": 359.18,
+   "dev": 0.02,
+   "confidence": 0.305,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.32,
+   "global_start": 359.2,
+   "words": [
+    {
+     "w": "And",
+     "start": 359.2,
+     "end": 359.36,
+     "score": 0.402,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 359.2,
+     "global_start": 359.2
+    },
+    {
+     "w": "may",
+     "start": 359.4,
+     "end": 359.6,
+     "score": 0.408,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 359.4,
+     "global_start": 359.4
+    },
+    {
+     "w": "the",
+     "start": 359.64,
+     "end": 359.74,
+     "score": 0.114,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 359.64,
+     "global_start": 359.64
+    },
+    {
+     "w": "shamans",
+     "start": 359.84,
+     "end": 360.32,
+     "score": 0.316,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 359.84,
+     "global_start": 359.84
+    },
+    {
+     "w": "dance",
+     "start": 360.34,
+     "end": 360.66,
+     "score": 0.256,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 360.34,
+     "global_start": 360.34
+    },
+    {
+     "w": "with",
+     "start": 360.66,
+     "end": 360.84,
+     "score": 0.693,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 360.66,
+     "global_start": 360.66
+    },
+    {
+     "w": "the",
+     "start": 360.84,
+     "end": 360.92,
+     "score": 0.05,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 360.84,
+     "global_start": 360.84
+    },
+    {
+     "w": "spirits",
+     "start": 360.98,
+     "end": 361.62,
+     "score": 0.398,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 360.98,
+     "global_start": 360.98
+    },
+    {
+     "w": "again",
+     "start": 361.94,
+     "end": 364.52,
+     "score": 0.111,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 361.94,
+     "global_start": 361.94
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "tag": "",
+   "text": "Shamanic flames of Anatolia",
+   "start": 365.01,
+   "end": 372.02,
+   "hand_start": 365.01,
+   "dev": 0.0,
+   "confidence": 0.347,
+   "source": "hand",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.12,
+   "global_start": 365.94,
+   "words": [
+    {
+     "w": "Shamanic",
+     "start": 365.94,
+     "end": 366.92,
+     "score": 0.627,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 365.94,
+     "global_start": 365.94
+    },
+    {
+     "w": "flames",
+     "start": 366.96,
+     "end": 367.6,
+     "score": 0.231,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 366.96,
+     "global_start": 366.96
+    },
+    {
+     "w": "of",
+     "start": 367.68,
+     "end": 369.78,
+     "score": 0.009,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 367.68,
+     "global_start": 367.68
+    },
+    {
+     "w": "Anatolia",
+     "start": 369.9,
+     "end": 372.02,
+     "score": 0.522,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 369.9,
+     "global_start": 369.9
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "tag": "",
+   "text": "Inwardly burn with passion",
+   "start": 374.68,
+   "end": 379.2,
+   "hand_start": 374.35,
+   "dev": 0.33,
+   "confidence": 0.294,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.98,
+   "global_start": 374.68,
+   "words": [
+    {
+     "w": "Inwardly",
+     "start": 374.68,
+     "end": 375.42,
+     "score": 0.358,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 374.68,
+     "global_start": 374.68
+    },
+    {
+     "w": "burn",
+     "start": 375.76,
+     "end": 376.24,
+     "score": 0.283,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 375.76,
+     "global_start": 375.76
+    },
+    {
+     "w": "with",
+     "start": 376.38,
+     "end": 377.5,
+     "score": 0.215,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 376.38,
+     "global_start": 376.38
+    },
+    {
+     "w": "passion",
+     "start": 378.48,
+     "end": 379.2,
+     "score": 0.322,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 378.48,
+     "global_start": 378.48
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "tag": "",
+   "text": "Lost memories from the forgotten centuries",
+   "start": 380.7,
+   "end": 387.0,
+   "hand_start": 380.49,
+   "dev": 0.21,
+   "confidence": 0.57,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 0.72,
+   "global_start": 380.7,
+   "words": [
+    {
+     "w": "Lost",
+     "start": 380.7,
+     "end": 381.14,
+     "score": 0.305,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 380.7,
+     "global_start": 380.7
+    },
+    {
+     "w": "memories",
+     "start": 381.28,
+     "end": 382.66,
+     "score": 0.373,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 381.28,
+     "global_start": 381.28
+    },
+    {
+     "w": "from",
+     "start": 383.38,
+     "end": 383.6,
+     "score": 0.929,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 383.38,
+     "global_start": 383.38
+    },
+    {
+     "w": "the",
+     "start": 383.66,
+     "end": 383.78,
+     "score": 0.833,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 383.66,
+     "global_start": 383.66
+    },
+    {
+     "w": "forgotten",
+     "start": 383.86,
+     "end": 384.78,
+     "score": 0.251,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 383.86,
+     "global_start": 383.86
+    },
+    {
+     "w": "centuries",
+     "start": 385.04,
+     "end": 387.0,
+     "score": 0.731,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 385.04,
+     "global_start": 385.04
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "tag": "",
+   "text": "Will ever awake?",
+   "start": 389.46,
+   "end": 395.92,
+   "hand_start": 389.48,
+   "dev": -0.02,
+   "confidence": 0.54,
+   "source": "aligned",
+   "agree": 1.0,
+   "check": false,
+   "max_gap": 1.64,
+   "global_start": 389.46,
+   "words": [
+    {
+     "w": "Will",
+     "start": 389.46,
+     "end": 390.24,
+     "score": 0.371,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 389.46,
+     "global_start": 389.46
+    },
+    {
+     "w": "ever",
+     "start": 390.36,
+     "end": 391.28,
+     "score": 0.832,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 390.36,
+     "global_start": 390.36
+    },
+    {
+     "w": "awake?",
+     "start": 392.92,
+     "end": 395.92,
+     "score": 0.418,
+     "agree": true,
+     "from": "anchored",
+     "context_start": 392.92,
+     "global_start": 392.92
+    }
+   ]
+  }
+ ]
+}
