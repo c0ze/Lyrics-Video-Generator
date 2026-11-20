@@ -3,7 +3,7 @@
 
 Input: an isolated vocal stem (any format ffmpeg/soundfile reads) and the song's
 line-level .lrc (hand-stamped with lyrics-sync; may carry [male]/[female]/[duet]/
-[choir] voice tags). Output, in --out:
+[choir] voice tags, also written [female:] or (Female):). Output, in --out:
 
   <name>.aligned.lrc   line LRC, voice tags kept; each line starts at its first
                        aligned word when that line aligned well, else at the hand stamp
@@ -60,7 +60,7 @@ FIRST_GAP = 0.6               # first word ending this long before the second on
 NUMS = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five",
         "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten"}
 TS = re.compile(r"^\[(\d+):(\d+(?:\.\d+)?)\]\s*(.*)$")
-VOICE = re.compile(r"^\[(male|female|duet|choir|both)\]\s*", re.I)
+VOICE = re.compile(r"^(?:\[(male|female|duet|choir|both):?\]|\((male|female|duet|choir|both)\):)\s*", re.I)
 
 
 def parse_lrc(path):
@@ -74,7 +74,7 @@ def parse_lrc(path):
         voice = None
         v = VOICE.match(text)
         if v:
-            voice, text = v.group(1).lower(), text[v.end():]
+            voice, text = (v.group(1) or v.group(2)).lower(), text[v.end():]
         if text.strip():
             lines.append({"hand": t, "voice": voice, "text": text.strip()})
     lines.sort(key=lambda l: l["hand"])
@@ -94,7 +94,7 @@ def tokenize_line(text):
     """Display words plus their normalised form; tokens that normalise to nothing
     (dashes, ellipses) are glued onto the previous word."""
     words = []
-    for tok in text.split():
+    for tok in text.replace("—", "— ").split():
         n = norm_word(tok)
         if n:
             words.append({"text": tok, "norm": n})
