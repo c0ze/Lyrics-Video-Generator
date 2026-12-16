@@ -17,6 +17,8 @@ import {
   ANTI_NATIVITY_VIDEO,
 } from "./AntiNativity/tracks";
 import type { AntiNativityProps } from "./AntiNativity/types";
+import { ArdaComposition, type ArdaCompositionProps } from "./Arda/ArdaComposition";
+import { ardaTracks } from "./Arda/tracks";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -115,6 +117,39 @@ export const RemotionRoot: React.FC = () => {
                 coverImageFile: track.coverImageFile,
                 bannerText: ANTI_NATIVITY_BANNER,
               } satisfies AntiNativityProps,
+            };
+          }}
+        />
+      ))}
+      {ardaTracks.map((track) => (
+        <Composition
+          key={track.compositionId}
+          id={track.compositionId}
+          component={
+            ArdaComposition as unknown as React.ComponentType<
+              Record<string, unknown>
+            >
+          }
+          durationInFrames={60 * 180}
+          fps={60}
+          width={1920}
+          height={1080}
+          defaultProps={
+            {
+              songId: track.songId,
+              hasScenes: true,
+            } satisfies ArdaCompositionProps
+          }
+          calculateMetadata={async () => {
+            const audioDuration = await getAudioDurationInSeconds(
+              staticFile(track.audioFile),
+            ).catch(() => 180);
+            return {
+              durationInFrames: Math.ceil(audioDuration * 60),
+              props: {
+                songId: track.songId,
+                hasScenes: true,
+              } satisfies ArdaCompositionProps,
             };
           }}
         />

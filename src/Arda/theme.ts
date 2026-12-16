@@ -16,8 +16,8 @@ export interface ArdaTheme {
 
 export const ARDA_THEMES: Record<string, ArdaTheme> = {
   "gwannad-i-lu": {
-    accent: "#e7c97e",
-    english: "#cdb37a",
+    accent: "#f3d991",
+    english: "#f3e8cc",
     glow: "rgba(216, 180, 106, 0.5)",
     particle: "leaves",
     particleColor: "rgba(216, 180, 106, 0.75)",
@@ -29,8 +29,8 @@ export const ARDA_THEMES: Record<string, ArdaTheme> = {
     mistColor: "rgba(216, 180, 106, 0.05)",
   },
   "i-dhae-odog": {
-    accent: "#d6e6f1",
-    english: "#9db6c4",
+    accent: "#e8f3fa",
+    english: "#ddeaf2",
     glow: "rgba(172, 198, 216, 0.55)",
     particle: "snow",
     particleColor: "rgba(210, 228, 240, 0.7)",
@@ -42,8 +42,8 @@ export const ARDA_THEMES: Record<string, ArdaTheme> = {
     mistColor: "rgba(172, 198, 216, 0.06)",
   },
   "i-dann-haer": {
-    accent: "#d98a64",
-    english: "#bfa78f",
+    accent: "#efa47d",
+    english: "#f0e4d8",
     glow: "rgba(180, 88, 62, 0.5)",
     particle: "embers",
     particleColor: "rgba(208, 122, 92, 0.8)",

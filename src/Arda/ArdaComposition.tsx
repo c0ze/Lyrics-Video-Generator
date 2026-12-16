@@ -12,7 +12,10 @@ import {
   delayRender,
   Img,
   interpolate,
+  Loop,
+  OffthreadVideo,
   random,
+  Sequence,
   staticFile,
   useCurrentFrame,
   useVideoConfig,
@@ -33,17 +36,17 @@ const cinzel = loadCinzel("normal", {
   ignoreTooManyRequestsWarning: true,
 });
 const cormorant = loadCormorant("normal", {
-  weights: ["500"],
+  weights: ["500", "600"],
   subsets: ["latin"],
   ignoreTooManyRequestsWarning: true,
 });
 const cormorantItalic = loadCormorant("italic", {
-  weights: ["500"],
+  weights: ["500", "600"],
   subsets: ["latin"],
   ignoreTooManyRequestsWarning: true,
 });
 
-const CROSSFADE = 36; // 0.6s @ 60fps
+const CROSSFADE = 120; // 2.0s @ 60fps — soft watercolor morph dissolve
 const MAX_LINE_HOLD = 8; // seconds a line stays before fading in a gap
 const REVEAL = 72; // frames to ink-in the Tengwar, left to right (slow, calligraphic)
 const ENGLISH_IN = 16; // english fades in after the Tengwar is fully revealed
@@ -52,7 +55,7 @@ const PREV_FADE = 12; // line fades out quickly at its end (old line gone before
 type SceneDef = { startLineIndex: number; imageId: string; motion: string };
 type SongScenes = {
   palette: string;
-  images: { id: string; prompt: string }[];
+  images: { id: string; prompt: string; videoSec?: number }[];
   scenes: SceneDef[];
 };
 const SONG_SCENES = (scenesJson as { songs: Record<string, SongScenes> }).songs;
@@ -63,9 +66,28 @@ export interface ArdaCompositionProps {
 }
 
 const clamp01 = (t: number) => Math.min(1, Math.max(0, t));
+const smoothstep = (t: number) => {
+  const c = clamp01(t);
+  return c * c * (3 - 2 * c);
+};
 const lerp = (a: number, b: number, t: number) => a + (b - a) * clamp01(t);
 
-const kenBurns = (motion: string, p: number) => {
+const kenBurns = (motion: string, p: number, subtle = false) => {
+  if (subtle) {
+    switch (motion) {
+      case "zoom-out":
+        return { scale: lerp(1.05, 1.01, p), x: 0, y: 0 };
+      case "pan-left":
+        return { scale: 1.04, x: lerp(1.0, -1.0, p), y: 0 };
+      case "pan-right":
+        return { scale: 1.04, x: lerp(-1.0, 1.0, p), y: 0 };
+      case "pan-up":
+        return { scale: 1.04, x: 0, y: lerp(1.0, -1.0, p) };
+      case "zoom-in":
+      default:
+        return { scale: lerp(1.01, 1.05, p), x: 0, y: 0 };
+    }
+  }
   switch (motion) {
     case "zoom-out":
       return { scale: lerp(1.16, 1.06, p), x: 0, y: 0 };
@@ -201,13 +223,13 @@ const LyricLine = ({
         aria-hidden
         style={{
           display: "inline-block",
-          maxWidth: "86%",
+          maxWidth: "90%",
           fontFamily: TENGWAR,
-          fontSize: 96,
-          lineHeight: 1.5,
+          fontSize: 114,
+          lineHeight: 1.48,
           color: theme.accent,
-          textShadow: `0 0 26px ${glow}, 0 0 10px rgba(0,0,0,0.9), 0 3px 10px rgba(0,0,0,0.85)`,
-          WebkitTextStroke: "1px rgba(0,0,0,0.45)",
+          textShadow: `0 0 32px ${glow}, 0 4px 18px rgba(0,0,0,1), 0 2px 6px rgba(0,0,0,0.98), 0 0 10px rgba(0,0,0,0.95)`,
+          WebkitTextStroke: "1.6px rgba(0,0,0,0.72)",
           WebkitMaskImage: mask,
           maskImage: mask,
         }}
@@ -218,11 +240,14 @@ const LyricLine = ({
         style={{
           fontFamily: CORMORANT,
           fontStyle: "italic",
-          fontSize: 40,
-          marginTop: 4,
+          fontWeight: 600,
+          fontSize: 50,
+          letterSpacing: "0.02em",
+          marginTop: 6,
           color: theme.english,
           opacity: englishOpacity,
-          textShadow: "0 2px 10px rgba(0,0,0,0.92), 0 0 6px rgba(0,0,0,0.8)",
+          textShadow:
+            "0 2px 5px rgba(0,0,0,1), 0 4px 18px rgba(0,0,0,0.98), 0 0 12px rgba(0,0,0,0.92)",
         }}
       >
         {line.en}
@@ -237,6 +262,13 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
   const song = ARDA_LYRICS[songId];
   const theme = ARDA_THEMES[songId];
   const sceneDefs = SONG_SCENES[songId].scenes;
+  const videoSecById = useMemo(() => {
+    const map: Record<string, number> = {};
+    for (const img of SONG_SCENES[songId].images) {
+      if (img.videoSec) map[img.id] = img.videoSec;
+    }
+    return map;
+  }, [songId]);
 
   const [handle] = useState(() => delayRender("Arda fonts"));
   useEffect(() => {
@@ -307,26 +339,52 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
       {/* scene track */}
       {hasScenes &&
         scenes.map((s, i) => {
-          if (frame < s.start - CROSSFADE || frame >= s.end) return null;
+          const seqFrom = Math.max(0, s.start - CROSSFADE);
+          const seqDur = Math.max(1, s.end - seqFrom);
+          const videoSec = videoSecById[s.imageId];
           const p = (frame - s.start) / Math.max(s.end - s.start, 1);
-          const kb = kenBurns(s.motion, p);
-          const opacity = interpolate(frame, [s.start - CROSSFADE, s.start], [0, 1], {
-            extrapolateLeft: "clamp",
-            extrapolateRight: "clamp",
-          });
+          const kb = kenBurns(s.motion, p, Boolean(videoSec));
+
+          // Soft dreamy watercolor morph: incoming eases out of mist/blur, outgoing melts into mist/blur
+          const inT = i === 0 ? 1 : smoothstep((frame - (s.start - CROSSFADE)) / CROSSFADE);
+          const isLast = i === scenes.length - 1;
+          const outT = isLast ? 0 : smoothstep((frame - (s.end - CROSSFADE)) / CROSSFADE);
+          const opacity = i === 0 ? smoothstep(frame / 75) : inT;
+          const blurPx = (1 - inT) * 14 + outT * 14;
+          const morphScale = kb.scale * (1 + (1 - inT) * 0.035 + outT * 0.035);
+          const morphBright = theme.brightness * (1 - outT * 0.12 + (1 - inT) * 0.06);
+
+          const mediaStyle: React.CSSProperties = {
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            transform: `scale(${morphScale}) translate(${kb.x}%, ${kb.y}%)`,
+            filter: `blur(${blurPx.toFixed(2)}px) saturate(${theme.saturation}) brightness(${morphBright.toFixed(3)}) contrast(${theme.contrast}) hue-rotate(${hueShift}deg)`,
+          };
           return (
-            <AbsoluteFill key={i} style={{ opacity, overflow: "hidden" }}>
-              <Img
-                src={staticFile(`Arda/scenes/${songId}/${s.imageId}.jpg`)}
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  objectFit: "cover",
-                  transform: `scale(${kb.scale}) translate(${kb.x}%, ${kb.y}%)`,
-                  filter: `saturate(${theme.saturation}) brightness(${theme.brightness}) contrast(${theme.contrast}) hue-rotate(${hueShift}deg)`,
-                }}
-              />
-            </AbsoluteFill>
+            <Sequence
+              key={i}
+              from={seqFrom}
+              durationInFrames={seqDur}
+              name={`scene-${i}-${s.imageId}`}
+            >
+              <AbsoluteFill style={{ opacity, overflow: "hidden" }}>
+                {videoSec ? (
+                  <Loop durationInFrames={Math.max(1, Math.round(videoSec * fps))}>
+                    <OffthreadVideo
+                      src={staticFile(`Arda/scenes/${songId}/${s.imageId}.mp4`)}
+                      muted
+                      style={mediaStyle}
+                    />
+                  </Loop>
+                ) : (
+                  <Img
+                    src={staticFile(`Arda/scenes/${songId}/${s.imageId}.jpg`)}
+                    style={mediaStyle}
+                  />
+                )}
+              </AbsoluteFill>
+            </Sequence>
           );
         })}
 
@@ -352,7 +410,21 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
           zIndex: 20,
           pointerEvents: "none",
           background:
-            "linear-gradient(to top, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.36) 20%, rgba(0,0,0,0) 40%)",
+            "linear-gradient(to top, rgba(0,0,0,0.86) 0%, rgba(0,0,0,0.62) 22%, rgba(0,0,0,0.24) 40%, rgba(0,0,0,0) 56%)",
+        }}
+      />
+
+      {/* subtle top-left corner scrim behind banner */}
+      <AbsoluteFill
+        style={{
+          zIndex: 24,
+          pointerEvents: "none",
+          background:
+            "radial-gradient(ellipse 46% 32% at 0% 0%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.32) 55%, rgba(0,0,0,0) 100%)",
+          opacity: interpolate(frame, [firstLineStart - 30, firstLineStart], [0, 1], {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+          }),
         }}
       />
 
@@ -360,10 +432,10 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
       <div
         style={{
           position: "absolute",
-          top: 46,
-          left: 56,
+          top: 42,
+          left: 54,
           zIndex: 25,
-          opacity: interpolate(frame, [firstLineStart - 30, firstLineStart], [0, 0.92], {
+          opacity: interpolate(frame, [firstLineStart - 30, firstLineStart], [0, 0.96], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -373,10 +445,11 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
           style={{
             fontFamily: CINZEL,
             fontWeight: 600,
-            fontSize: 30,
+            fontSize: 38,
             letterSpacing: "0.34em",
             color: theme.accent,
-            textShadow: "0 2px 10px rgba(0,0,0,0.9), 0 0 6px rgba(0,0,0,0.85)",
+            textShadow:
+              "0 2px 6px rgba(0,0,0,1), 0 4px 18px rgba(0,0,0,0.96), 0 0 10px rgba(0,0,0,0.9)",
           }}
         >
           ARDA
@@ -385,10 +458,12 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
           style={{
             fontFamily: CORMORANT,
             fontStyle: "italic",
-            fontSize: 26,
+            fontWeight: 600,
+            fontSize: 32,
             color: theme.english,
             marginTop: 2,
-            textShadow: "0 2px 10px rgba(0,0,0,0.92), 0 0 6px rgba(0,0,0,0.85)",
+            textShadow:
+              "0 2px 6px rgba(0,0,0,1), 0 4px 16px rgba(0,0,0,0.96), 0 0 8px rgba(0,0,0,0.9)",
           }}
         >
           {song.titleEn}
@@ -403,6 +478,8 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
             justifyContent: "center",
             alignItems: "center",
             textAlign: "center",
+            background:
+              "radial-gradient(ellipse 72% 58% at 50% 50%, rgba(0,0,0,0.64) 0%, rgba(0,0,0,0.34) 52%, rgba(0,0,0,0) 86%)",
             opacity:
               interpolate(frame, [12, 54], [0, 1], { extrapolateRight: "clamp" }) *
               interpolate(frame, [firstLineStart - 36, firstLineStart], [1, 0], {
@@ -415,10 +492,11 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
             aria-hidden
             style={{
               fontFamily: TENGWAR,
-              fontSize: 150,
-              lineHeight: 1.5,
+              fontSize: 176,
+              lineHeight: 1.48,
               color: theme.accent,
-              textShadow: `0 0 40px ${theme.glow}, 0 4px 20px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.85)`,
+              WebkitTextStroke: "2px rgba(0,0,0,0.7)",
+              textShadow: `0 0 46px ${theme.glow}, 0 6px 24px rgba(0,0,0,1), 0 3px 10px rgba(0,0,0,0.98)`,
             }}
           >
             {song.titleTeng}
@@ -426,11 +504,13 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
           <div
             style={{
               fontFamily: CINZEL,
-              fontSize: 56,
+              fontWeight: 600,
+              fontSize: 70,
               letterSpacing: "0.18em",
-              color: "#efe7d6",
+              color: "#f7f1e3",
               marginTop: 8,
-              textShadow: "0 3px 18px rgba(0,0,0,0.95), 0 0 10px rgba(0,0,0,0.85)",
+              textShadow:
+                "0 4px 22px rgba(0,0,0,1), 0 2px 8px rgba(0,0,0,0.98), 0 0 12px rgba(0,0,0,0.9)",
             }}
           >
             {song.title}
@@ -439,10 +519,12 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
             style={{
               fontFamily: CORMORANT,
               fontStyle: "italic",
-              fontSize: 36,
+              fontWeight: 600,
+              fontSize: 46,
               color: theme.english,
-              marginTop: 10,
-              textShadow: "0 2px 14px rgba(0,0,0,0.95), 0 0 8px rgba(0,0,0,0.85)",
+              marginTop: 12,
+              textShadow:
+                "0 3px 16px rgba(0,0,0,1), 0 2px 6px rgba(0,0,0,0.98), 0 0 10px rgba(0,0,0,0.9)",
             }}
           >
             {song.titleEn}
@@ -457,8 +539,8 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
             position: "absolute",
             left: 0,
             right: 0,
-            bottom: 150,
-            height: 280,
+            bottom: 126,
+            height: 310,
           }}
         >
           {active && (
@@ -480,6 +562,8 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
           justifyContent: "center",
           alignItems: "center",
           textAlign: "center",
+          background:
+            "radial-gradient(ellipse 70% 56% at 50% 50%, rgba(0,0,0,0.68) 0%, rgba(0,0,0,0.35) 55%, rgba(0,0,0,0) 88%)",
           opacity: interpolate(
             frame,
             [durationInFrames - 90, durationInFrames - 40],
@@ -492,24 +576,13 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
           style={{
             fontFamily: CINZEL,
             fontWeight: 600,
-            fontSize: 64,
+            fontSize: 82,
             letterSpacing: "0.34em",
             color: theme.accent,
+            textShadow: "0 4px 22px rgba(0,0,0,1), 0 2px 8px rgba(0,0,0,0.98)",
           }}
         >
           ARDA
-        </div>
-        <div
-          style={{
-            fontFamily: CORMORANT,
-            fontSize: 30,
-            letterSpacing: "0.3em",
-            textTransform: "uppercase",
-            color: theme.english,
-            marginTop: 14,
-          }}
-        >
-          lind.arda.tr
         </div>
       </AbsoluteFill>
     </AbsoluteFill>
