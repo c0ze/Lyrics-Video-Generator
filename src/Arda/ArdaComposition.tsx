@@ -555,36 +555,20 @@ export const ArdaComposition = ({ songId, hasScenes }: ArdaCompositionProps) => 
         </div>
       </AbsoluteFill>
 
-      {/* end card */}
+      {/* gentle fade to black at the very end (no end card) */}
       <AbsoluteFill
         style={{
           zIndex: 27,
-          justifyContent: "center",
-          alignItems: "center",
-          textAlign: "center",
-          background:
-            "radial-gradient(ellipse 70% 56% at 50% 50%, rgba(0,0,0,0.68) 0%, rgba(0,0,0,0.35) 55%, rgba(0,0,0,0) 88%)",
+          pointerEvents: "none",
+          backgroundColor: "#000",
           opacity: interpolate(
             frame,
-            [durationInFrames - 90, durationInFrames - 40],
+            [durationInFrames - 75, durationInFrames - 5],
             [0, 1],
             { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
           ),
         }}
-      >
-        <div
-          style={{
-            fontFamily: CINZEL,
-            fontWeight: 600,
-            fontSize: 82,
-            letterSpacing: "0.34em",
-            color: theme.accent,
-            textShadow: "0 4px 22px rgba(0,0,0,1), 0 2px 8px rgba(0,0,0,0.98)",
-          }}
-        >
-          ARDA
-        </div>
-      </AbsoluteFill>
+      />
     </AbsoluteFill>
   );
 };
